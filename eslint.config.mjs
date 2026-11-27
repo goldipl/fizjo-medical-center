@@ -1,9 +1,14 @@
-import { defineConfig, globalIgnores } from "eslint/config";
-import nextVitals from "eslint-config-next/core-web-vitals";
-import nextTs from "eslint-config-next/typescript";
+// Konfiguracja generowana przez modul @nuxt/eslint (wymaga `nuxt prepare`, uruchamianego po `npm install`).
+import withNuxt from "./.nuxt/eslint.config.mjs";
 
-export default defineConfig([
-  ...nextVitals,
-  ...nextTs,
-  globalIgnores([".next/**", "out/**", "build/**", "public/**", "next-env.d.ts"]),
-]);
+export default withNuxt(
+  {
+    ignores: [".output/**", ".nuxt/**", "public/**", "dist/**"],
+  },
+  {
+    rules: {
+      // Opcjonalne propsy w defineProps<...>() maja celowo wartosc undefined.
+      "vue/require-default-prop": "off",
+    },
+  },
+);

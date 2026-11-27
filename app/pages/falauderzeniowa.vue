@@ -1,0 +1,27 @@
+<script setup lang="ts">
+import { bodyShaping, findPrice, metaDescription, shockwaveBlocks, treatmentPrice } from "#shared/content";
+
+usePageSeo("falauderzeniowa", "/falauderzeniowa/");
+</script>
+
+<template>
+  <TherapyLayout
+    path="/falauderzeniowa/"
+    crumb="Fala uderzeniowa"
+    title="Fala uderzeniowa – nowoczesna metoda leczenia"
+    lead="Fizykoterapia nie przyniosła rezultatu? Terapia falą uderzeniową działa przeciwbólowo, poprawia przepływ krwi w leczonym miejscu i stymuluje regenerację tkanek miękkich."
+    therapy="Terapia falą uderzeniową"
+    :description="metaDescription('falauderzeniowa')"
+    :blocks="shockwaveBlocks"
+    :prices="[
+      { label: 'Zabieg falą uderzeniową', price: findPrice('Fala uderzeniowa') },
+      { label: 'Fala uderzeniowa na cellulit', price: treatmentPrice(bodyShaping, 'Fala uderzeniowa'), href: '/modelowanie-sylwetki/' },
+    ]"
+    :related="[
+      { label: 'TR-Therapy', href: '/trtherapy/' },
+      { label: 'Terapia manualna', href: '/oferta/#terapia-manualna' },
+      { label: 'Fizykoterapia', href: '/oferta/#fizykoterapia' },
+      { label: 'Modelowanie sylwetki', href: '/modelowanie-sylwetki/' },
+    ]"
+  />
+</template>

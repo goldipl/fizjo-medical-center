@@ -1,7 +1,10 @@
 node_modules/
-.next/
-out/
+.nuxt/
+.output/
+.data/
+.cache/
+dist/
 public/_img/
-next-env.d.ts
 *.tsbuildinfo
 .env*.local
+.env

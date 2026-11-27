@@ -1,0 +1,229 @@
+@import "tailwindcss";
+
+/* Paleta z nowego logo: granat "Fizjo" (#075a86), niebieski "Centrum Medyczne" (#1b6196),
+   czerwien "Medica" (#d6121f) oraz kolory postaci w emblemacie: niebieski, zielony, pomaranczowy. */
+@theme {
+  --color-ink: #0d2436;
+  --color-muted: #4d6375;
+  --color-line: #d9e7ef;
+  --color-paper: #f4f9fc;
+  --color-tint: #e7f3fa;
+  --color-mist: #cfe6f4;
+  --color-halo: #bcdbea;
+
+  --color-navy: #062f48;
+  --color-navy-2: #0a3d5c;
+  --color-brand: #075a86;
+  --color-brand-2: #1b6196;
+  --color-sky: #0a9fdc;
+  --color-leaf: #279542;
+  --color-leaf-dark: #1c7a34;
+  --color-lime: #8abd42;
+  --color-sun: #f19736;
+  --color-amber: #f8af31;
+  --color-accent: #d6121f;
+  --color-accent-dark: #ad0d18;
+
+  --color-facebook: #0866ff;
+  --color-instagram: #d62976;
+
+  /* Fonty Google pobiera i serwuje lokalnie modul @nuxt/fonts (patrz nuxt.config.ts) */
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --radius-card: 1.25rem;
+  --radius-panel: 2rem;
+
+  --shadow-soft: 0 1px 2px rgb(6 47 72 / 0.05), 0 10px 30px -12px rgb(6 47 72 / 0.16);
+  --shadow-lift: 0 2px 6px rgb(6 47 72 / 0.06), 0 28px 56px -24px rgb(6 47 72 / 0.34);
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Gradient w barwach Instagrama, przyciemniony tak, by bialy tekst w srodku mial kontrast min. 4.5:1 */
+@utility bg-instagram-gradient {
+  background-image: linear-gradient(45deg, #f77737 0%, #e1306c 35%, #c13584 65%, #833ab4 100%);
+}
+
+@utility text-gradient-brand {
+  background-image: linear-gradient(90deg, var(--color-brand) 0%, var(--color-sky) 100%);
+  background-clip: text;
+  color: transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6.5rem;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* Pasek postepu slajdu w hero (HeroSlider) */
+@keyframes hero-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  ::before,
+  ::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus, var(--color-brand));
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.on-dark {
+  --focus: #ffffff;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+::selection {
+  background: var(--color-mist);
+  color: var(--color-navy);
+}
+
+/* Tresci opisowe przeniesione ze starej strony (HTML w plikach content/*.json) */
+.rich {
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+.rich > * + * {
+  margin-top: 1rem;
+}
+.rich h3 {
+  margin-top: 2rem;
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--color-navy);
+}
+.rich > h3:first-child {
+  margin-top: 0;
+}
+.rich h3 + * {
+  margin-top: 0.5rem;
+}
+.rich h3 + h3 {
+  margin-top: 0.75rem;
+  font-size: 1rem;
+  color: var(--color-brand);
+}
+.rich strong {
+  font-weight: 700;
+  color: var(--color-navy);
+}
+.rich ul,
+.rich ol {
+  display: grid;
+  gap: 0.45rem;
+}
+.rich ul ul,
+.rich ul + ul {
+  margin-top: 0.5rem;
+}
+.rich ul > li {
+  position: relative;
+  padding-left: 1.5rem;
+}
+.rich ul > li::before {
+  content: "";
+  position: absolute;
+  left: 0.3rem;
+  top: 0.72em;
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 999px;
+  background: var(--color-sky);
+}
+.rich ol {
+  counter-reset: item;
+}
+.rich ol > li {
+  position: relative;
+  padding-left: 2.1rem;
+  counter-increment: item;
+}
+.rich ol > li::before {
+  content: counter(item);
+  position: absolute;
+  left: 0;
+  top: 0.15em;
+  display: grid;
+  place-items: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 999px;
+  background: var(--color-tint);
+  color: var(--color-brand);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.rich a {
+  color: var(--color-brand);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.rich em {
+  color: var(--color-muted);
+  font-size: 0.875rem;
+}
+.rich img {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+/* Akordeony (oferta, FAQ) */
+details > summary {
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+details[open] .details-chevron {
+  transform: rotate(180deg);
+}
+details[open] .details-hide {
+  display: none;
+}
