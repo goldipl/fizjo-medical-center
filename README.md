@@ -40,6 +40,7 @@ Built with Next.js and exported to plain static HTML, so it runs on ordinary Apa
 - [Pages](#pages)
 - [Project structure](#project-structure)
 - [Credits](#credits)
+- [License](#license)
 
 ## About the project
 
@@ -279,3 +280,7 @@ The `.htaccess` file (source: `public/.htaccess`) does the following:
 Design and development by **[mgodlewskidev.pl](https://mgodlewskidev.pl/)**.
 
 The source code is published for portfolio purposes. All content, photos, the logo and other brand assets belong to **Centrum Medyczne FizjoMedica s.c.** and may not be reused without permission.
+
+## License
+
+**View only. All rights reserved.** This repository is public so the project can be reviewed as part of a portfolio. It is not open source. Copying, reproducing, distributing, modifying, deploying or using the code, design or content in any other project, including for AI training, is prohibited without prior written permission. See [LICENSE](LICENSE) for the full terms.

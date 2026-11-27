@@ -2,6 +2,7 @@
   "name": "fizjomedica-2027",
   "version": "1.0.0",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE",
   "description": "Strona Centrum Medycznego FizjoMedica w Radomiu - Next.js, TypeScript, Tailwind CSS (statyczny eksport)",
   "engines": {
     "node": ">=20.9.0"

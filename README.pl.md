@@ -106,3 +106,7 @@ src/lib/            dane strony, nawigacja, ładowanie treści, SEO (JSON-LD)
 ```
 
 Projekt i realizacja: [mgodlewskidev.pl](https://mgodlewskidev.pl/)
+
+## Licencja
+
+**Wyłącznie do podglądu. Wszelkie prawa zastrzeżone.** Repozytorium jest publiczne tylko po to, żeby można było obejrzeć projekt w ramach portfolio – nie jest to projekt open source. Bez uprzedniej pisemnej zgody zabrania się kopiowania, powielania, rozpowszechniania, modyfikowania i wdrażania projektu oraz wykorzystywania kodu, wyglądu lub treści w innych projektach (także do trenowania AI). Pełne warunki: [LICENSE](LICENSE).
