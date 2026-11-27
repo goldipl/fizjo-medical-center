@@ -8,14 +8,14 @@
 # FizjoMedica Medical Center: Website
 
 **The website of a physiotherapy and rehabilitation clinic in Radom, Poland.**<br>
-Built with Next.js and exported to plain static HTML, so it runs on ordinary Apache hosting without Node.js.
+Built with Nuxt and generated as plain static HTML, so it runs on ordinary Apache hosting without Node.js.
 
-[![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs&logoColor=white)](https://nextjs.org/)
-[![React](https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white)](https://react.dev/)
+[![Nuxt](https://img.shields.io/badge/Nuxt-4-00DC82?logo=nuxt&logoColor=white)](https://nuxt.com/)
+[![Vue](https://img.shields.io/badge/Vue-3-4FC08D?logo=vuedotjs&logoColor=white)](https://vuejs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-6-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Output](https://img.shields.io/badge/output-static_HTML-075a86)](#deployment)
-[![Node](https://img.shields.io/badge/node-%E2%89%A520.9-5FA04E?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![Node](https://img.shields.io/badge/node-%E2%89%A522.22-5FA04E?logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 
 [**Production domain**](https://www.fizjomedica.radom.pl) · [Screenshots](#screenshots) · [Getting started](#getting-started) · [Polska wersja](README.pl.md)
 
@@ -132,9 +132,9 @@ The rebuild had four goals:
 - Every URL from the previous site still works. Legacy `.html` addresses redirect with **301** to their new equivalents.
 
 ### Performance
-- Responsive WebP images at 480, 960 and 1600 px, generated at build time and served through a custom `next/image` loader.
-- Fonts are downloaded at build time and served from the site's own domain, so no requests go to Google Fonts.
-- Minimal client-side JavaScript: only seven small interactive components (the slider, menu, carousel, search, gallery, map and video) run in the browser. Everything else is static HTML.
+- Responsive WebP images at 480, 960 and 1600 px, generated at build time and served through the `AppImage` component (`srcset` and lazy loading).
+- Fonts are downloaded at build time by `@nuxt/fonts` and served from the site's own domain, so no requests go to Google Fonts. Fallback font metrics keep the layout from shifting while they load.
+- Every page arrives as complete HTML. Vue then hydrates it, so moving between pages happens without a full reload, and each page's JavaScript is split into its own chunk.
 - Gzip compression and long-lived immutable caching for hashed assets, both configured in `.htaccess`.
 
 ### Privacy
@@ -150,14 +150,14 @@ The rebuild had four goals:
 
 | Area | Technology |
 | --- | --- |
-| Framework | [Next.js 16](https://nextjs.org/) (App Router, `output: "export"`) |
-| UI | [React 19](https://react.dev/) (Server Components by default) |
+| Framework | [Nuxt 4](https://nuxt.com/) (static generation with `nuxt generate`) |
+| UI | [Vue 3](https://vuejs.org/) (single-file components, `<script setup>`) |
 | Language | [TypeScript 6](https://www.typescriptlang.org/) |
-| Styling | [Tailwind CSS 4](https://tailwindcss.com/), with design tokens in `src/app/globals.css` |
-| Icons | [Lucide](https://lucide.dev/) |
-| Fonts | Inter (body) and Plus Jakarta Sans (headings), self-hosted through `next/font` |
-| Images | [sharp](https://sharp.pixelplumbing.com/) to generate WebP, plus a custom `next/image` loader |
-| Quality | ESLint 9 (`eslint-config-next`) and `tsc --noEmit` |
+| Styling | [Tailwind CSS 4](https://tailwindcss.com/) (`@tailwindcss/vite`), with design tokens in `app/assets/css/main.css` |
+| Icons | [Lucide](https://lucide.dev/) (`@lucide/vue`) |
+| Fonts | Inter (body) and Plus Jakarta Sans (headings), self-hosted through [`@nuxt/fonts`](https://fonts.nuxt.com/) |
+| Images | [sharp](https://sharp.pixelplumbing.com/) to generate WebP, plus the `AppImage` component |
+| Quality | ESLint 9 (`@nuxt/eslint`) and `nuxt typecheck` (`vue-tsc`) |
 | Hosting | Any Apache server: static files plus `.htaccess` |
 
 ## How it works
@@ -166,20 +166,20 @@ The rebuild had four goals:
 flowchart LR
     A["content/*.json<br/>texts, prices, team"] --> C
     B["public/assets<br/>original JPG / PNG"] -->|"optimize-images.mjs<br/>(sharp)"| D["public/_img<br/>WebP 480 / 960 / 1600"]
-    D --> C["next build<br/>static export"]
-    C -->|"fix-prefetch.mjs"| E["out/<br/>static site"]
+    D --> C["nuxt generate<br/>pre-rendered pages"]
+    C --> E[".output/public<br/>static site"]
     E -->|"FTP upload"| F["Apache hosting<br/>+ .htaccess"]
 ```
 
-- **Content as data.** Texts, treatments, prices, team bios, the FAQ and the gallery live in JSON files in `content/`. Pages and components read them at build time through `src/lib/content.ts`, so editing content doesn't require touching JSX.
-- **Image pipeline.** `scripts/optimize-images.mjs` converts every photo in `public/assets/` to WebP at three widths. It is incremental, so only new or changed files are processed. It also trims the white margins baked into older gallery and team photos. `src/lib/image-loader.ts` maps `/assets/x.jpg` to the generated variants.
-- **Prefetch fix.** The static export writes route prefetch data into nested folders, but the client requests it as flat file names. `scripts/fix-prefetch.mjs` flattens those folders after the build, so static hosting doesn't return 404s for prefetch requests.
-- **Production-like preview.** `scripts/serve.mjs` serves `out/` the way the Apache configuration does, with directory indexes, `404.html`, gzip and matching cache headers.
+- **Content as data.** Texts, treatments, prices, team bios, the FAQ and the gallery live in JSON files in `content/`. Pages and components read them through `shared/content.ts`, so editing content doesn't require touching Vue templates. The `shared/` folder is used by both the Vue app and the Nitro server routes that generate `sitemap.xml`, `robots.txt` and `manifest.webmanifest`.
+- **Image pipeline.** `scripts/optimize-images.mjs` converts every photo in `public/assets/` to WebP at three widths. It is incremental, so only new or changed files are processed. It also trims the white margins baked into older gallery and team photos. `app/utils/image.ts` maps `/assets/x.jpg` to the generated variants, and `AppImage` builds the `srcset` from them.
+- **Static generation.** `nuxt generate` pre-renders every page, the 15 team profiles and the server routes, following links between pages to make sure none is missed. A broken internal link fails the build. The 404 page is server-rendered too (`experimental.prerenderErrorPages`), so `404.html` contains the full page rather than an empty shell.
+- **Production-like preview.** `scripts/serve.mjs` serves `.output/public` the way the Apache configuration does, with directory indexes, `404.html`, gzip and matching cache headers.
 - **Brand assets.** `scripts/generate-brand.mjs` derives the inverse logo, the emblem, the favicons, the app icons and the 1200×630 Open Graph image from the master SVG logo.
 
 ## Getting started
 
-**Requirements:** Node.js 20.9 or newer.
+**Requirements:** Node.js 22.22+, 24.15+ or 26+.
 
 ```bash
 git clone https://github.com/goldipl/fizjo-medical-center.git
@@ -193,25 +193,25 @@ Then open <http://localhost:3000>.
 | Script | Description |
 | --- | --- |
 | `npm run dev` | Generates WebP images, then starts the development server |
-| `npm run build` | Generates images, builds the static site into `out/` and applies the prefetch fix |
-| `npm run preview` | Serves `out/` locally the way production hosting does (set another port with `PORT=4000`) |
+| `npm run build` | Generates images and builds the static site into `.output/public` |
+| `npm run preview` | Serves `.output/public` locally the way production hosting does (set another port with `PORT=4000`) |
 | `npm run lint` | Runs ESLint |
-| `npm run typecheck` | Runs the TypeScript type checker |
+| `npm run typecheck` | Runs the TypeScript type checker (`vue-tsc`) |
 | `npm run images` | Runs only the WebP image generation |
 | `npm run brand` | Regenerates the brand assets from the master logo (needed only after a logo change) |
 
-> `public/_img/` is generated automatically and is not tracked in Git.
+> `public/_img/` is generated automatically and is not tracked in Git. `npm install` also runs `nuxt prepare`, which generates the types and the ESLint configuration in `.nuxt/`.
 
 ## Deployment
 
 1. Run `npm run build`.
-2. Upload the **contents** of `out/` to the web root of the server, for example over FTP. Include the hidden `.htaccess` file.
+2. Upload the **contents** of `.output/public/` to the web root of the server, for example over FTP. Include the hidden `.htaccess` file.
 
 The `.htaccess` file (source: `public/.htaccess`) does the following:
 
 - forces **HTTPS** and the **www** host
 - sends **301 redirects** from legacy `.html` addresses and old team-member URLs
-- enables gzip **compression** and sets **cache headers** (immutable for hashed `/_next/static/` assets)
+- enables gzip **compression** and sets **cache headers** (immutable for hashed `/_nuxt/` assets, always fresh for HTML and `/_nuxt/builds/latest.json`)
 - adds **security headers**: `X-Content-Type-Options`, `Referrer-Policy`, `X-Frame-Options` and `Permissions-Policy`
 - serves a custom **404** page
 
@@ -221,8 +221,8 @@ The `.htaccess` file (source: `public/.htaccess`) does the following:
 
 | What | Where |
 | --- | --- |
-| Phone numbers, e-mail, address, opening hours, map, social media links | `src/lib/site.ts` |
-| Main navigation, the "Offer" mega menu, footer links | `src/lib/navigation.ts` |
+| Phone numbers, e-mail, address, opening hours, map, social media links | `shared/site.ts` |
+| Main navigation, the "Offer" mega menu, footer links | `shared/navigation.ts` |
 | SEO titles and descriptions for every page | `content/meta.json` |
 | Treatment catalogue (descriptions, categories, summaries) | `content/offer.json` |
 | Price list | `content/pricing.json` |
@@ -231,8 +231,9 @@ The `.htaccess` file (source: `public/.htaccess`) does the following:
 | Shockwave therapy and TR-Therapy pages | `content/falauderzeniowa.json`, `content/trtherapy.json` |
 | Gallery (photo groups, video) | `content/gallery.json` |
 | FAQ | `content/faq.json` |
-| Home page sections | `src/components/home/` |
-| Colours, fonts, typography | `src/app/globals.css` |
+| Home page sections | `app/components/home/` |
+| Colours, typography | `app/assets/css/main.css` |
+| Fonts (families, weights) | `nuxt.config.ts` (`fonts`) |
 | Photos | `public/assets/` |
 
 ## Pages
@@ -267,12 +268,18 @@ The `.htaccess` file (source: `public/.htaccess`) does the following:
 ├── scripts/
 │   ├── optimize-images.mjs   # JPG/PNG → responsive WebP
 │   ├── generate-brand.mjs    # Logo → favicons, icons, OG image
-│   ├── fix-prefetch.mjs      # Post-build fix for static prefetch files
-│   └── serve.mjs             # Production-like local preview of out/
-└── src/
-    ├── app/              # App Router pages, metadata, sitemap, robots, manifest
-    ├── components/       # Layout, home sections, content blocks, contact, team, social
-    └── lib/              # Site config, navigation, content loading, SEO (JSON-LD), image loader
+│   └── serve.mjs             # Production-like local preview of .output/public
+├── app/
+│   ├── pages/            # One file per page; [slug].vue holds the team profiles
+│   ├── layouts/          # Shared page frame: top bar, header, footer, site-wide SEO
+│   ├── components/       # Layout, home sections, content blocks, contact, team, social, UI
+│   ├── composables/      # usePageSeo, useJsonLd, useListFilter
+│   ├── utils/            # Image URLs, button styles, social profiles
+│   ├── assets/css/       # Tailwind CSS and design tokens
+│   └── error.vue         # 404 and error page (pre-rendered as 404.html)
+├── shared/               # Site config, navigation, content loading, SEO (JSON-LD), routes
+├── server/routes/        # sitemap.xml, robots.txt, manifest.webmanifest
+└── nuxt.config.ts        # Head defaults, static generation, fonts
 ```
 
 ## Credits

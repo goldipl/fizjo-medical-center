@@ -1,9 +1,11 @@
-<!-- BEGIN:nextjs-agent-rules -->
+# FizjoMedica 2027 – notes for coding agents
 
-## This is NOT the Next.js you know
+Nuxt 4 site generated as static HTML (`nuxt generate` → `.output/public`, deployed over FTP to Apache). Content is in Polish.
 
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
-
-This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
-
-<!-- END:nextjs-agent-rules -->
+- `app/` – Vue app (Nuxt 4 `srcDir`): pages, layout, components, composables, utils, `error.vue`.
+- `shared/` – plain TypeScript used by both the app and `server/routes/` (import via `#shared/...`). No Vue or Nuxt APIs here.
+- `content/*.json` – texts, prices, team, gallery, SEO titles (`content/meta.json`, one key per page or team slug).
+- Components are registered by file name without a folder prefix (`components: [{ pathPrefix: false }]`), so file names must stay unique.
+- URLs end with a slash (`/oferta/`); keep internal links in that form. A new page needs an entry in `content/meta.json` and in `shared/routes.ts`.
+- Images: use `<AppImage>` for photos under `/assets/`; WebP variants come from `scripts/optimize-images.mjs`.
+- Before finishing: `npm run lint`, `npm run typecheck`, `npm run build` (a broken internal link fails the build).
