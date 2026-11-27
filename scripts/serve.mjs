@@ -1,4 +1,4 @@
-// Podglad gotowej strony z katalogu out/ - dziala jak hosting z public/.htaccess:
+// Podglad gotowej strony z katalogu .output/public - dziala jak hosting z public/.htaccess:
 // index.html w katalogach, 404.html, kompresja gzip i podobne naglowki cache.
 // Uzycie: npm run preview  (domyslnie http://localhost:3000, inny port: PORT=4000 npm run preview)
 import fs from "node:fs";
@@ -6,7 +6,7 @@ import http from "node:http";
 import path from "node:path";
 import zlib from "node:zlib";
 
-const ROOT = path.resolve("out");
+const ROOT = path.resolve(".output/public");
 const PORT = Number(process.env.PORT) || 3000;
 const TYPES = {
   ".html": "text/html; charset=utf-8",
@@ -29,12 +29,14 @@ const TYPES = {
 const COMPRESSIBLE = new Set([".html", ".js", ".css", ".json", ".txt", ".xml", ".webmanifest", ".svg"]);
 
 if (!fs.existsSync(ROOT)) {
-  console.error("Brak katalogu out/ - najpierw uruchom: npm run build");
+  console.error("Brak katalogu .output/public - najpierw uruchom: npm run build");
   process.exit(1);
 }
 
 function cacheControl(pathname, ext) {
-  if (pathname.startsWith("/_next/static/")) return "public, max-age=31536000, immutable";
+  // latest.json wskazuje aktualna wersje strony - musi byc zawsze swiezy; reszta plikow Nuxt ma hash w nazwie.
+  if (pathname === "/_nuxt/builds/latest.json") return "public, max-age=0, must-revalidate";
+  if (pathname.startsWith("/_nuxt/")) return "public, max-age=31536000, immutable";
   if ([".webp", ".jpg", ".jpeg", ".png", ".svg", ".ico", ".pdf"].includes(ext)) return "public, max-age=2592000";
   return "public, max-age=0, must-revalidate";
 }

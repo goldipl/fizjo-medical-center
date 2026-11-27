@@ -43,14 +43,15 @@ RewriteRule ^ /%1/ [R=301,L]
 </IfModule>
 
 <IfModule mod_headers.c>
-  # Cache: HTML zawsze aktualny, obrazy 30 dni, pliki Next.js z hashem w nazwie - rok
-  <FilesMatch "\.(html|txt|xml|webmanifest)$">
+  # Cache: HTML zawsze aktualny, obrazy 30 dni, pliki Nuxt z hashem w nazwie (/_nuxt/: JS, CSS, fonty) - rok.
+  # Wyjatek: /_nuxt/builds/latest.json wskazuje aktualna wersje strony, wiec musi byc zawsze swiezy.
+  <FilesMatch "\.(html|txt|xml|webmanifest|json)$">
     Header set Cache-Control "public, max-age=0, must-revalidate"
   </FilesMatch>
   <FilesMatch "\.(webp|jpe?g|png|svg|ico|pdf)$">
     Header set Cache-Control "public, max-age=2592000"
   </FilesMatch>
-  <If "%{REQUEST_URI} =~ m#^/_next/static/#">
+  <If "%{REQUEST_URI} =~ m#^/_nuxt/# && %{REQUEST_URI} != '/_nuxt/builds/latest.json'">
     Header set Cache-Control "public, max-age=31536000, immutable"
   </If>
 

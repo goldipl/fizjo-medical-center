@@ -9,7 +9,8 @@ const ROOT = process.cwd();
 const SOURCE = path.join(ROOT, "FizjoMedica_logo.svg");
 const BRAND = path.join(ROOT, "public", "brand");
 const OG = path.join(ROOT, "public", "og");
-const APP = path.join(ROOT, "src", "app");
+// favicon.ico, icon.svg i apple-icon.png trafiaja do public/ (linki w nuxt.config.ts)
+const APP = path.join(ROOT, "public");
 for (const dir of [BRAND, OG, APP]) fs.mkdirSync(dir, { recursive: true });
 
 const logo = fs.readFileSync(SOURCE, "utf8");
