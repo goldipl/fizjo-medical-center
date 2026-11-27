@@ -1,0 +1,127 @@
+{
+  "title": "Zabiegi upiększające - Modelowanie sylwetki",
+  "images": [
+    {
+      "src": "/assets/img/odchudzanie.jpg",
+      "alt": "Centrum Medyczne Radom Spa Masaż Rehabilitacja"
+    },
+    {
+      "src": "/assets/img/odchudzanie1.jpg",
+      "alt": "Centrum Medyczne Radom Spa Masaż Rehabilitacja"
+    },
+    {
+      "src": "/assets/img/odchudzanie2.jpg",
+      "alt": "Centrum Medyczne Radom Spa Masaż Rehabilitacja"
+    },
+    {
+      "src": "/assets/img/odchudzanie3.jpg",
+      "alt": "Centrum Medyczne Radom Spa Masaż Rehabilitacja"
+    },
+    {
+      "src": "/assets/img/odchudzanie4.jpg",
+      "alt": "Centrum Medyczne Radom Spa Masaż Rehabilitacja"
+    }
+  ],
+  "treatments": [
+    {
+      "title": "Masaż bańką chińską na brzuch-boczki lub uda-pośladki",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p> Masaż rozpoczyna się od przegłaskania i roztarcia wybranej części ciała po czym następuje masaż próżniowy bańką chińską. Masaż poprawia ukrwienie i przepływ chłonki przez naczynia limfatyczne czyli działa również drenująco. Masaż widocznie poprawia jędrność i sprężystość skóry, stosowany systematycznie w seriach widocznie redukuje cellulit i zbędne kilogramy. </p>"
+        }
+      ],
+      "prices": [
+        {
+          "group": null,
+          "label": "30min",
+          "price": "80zł"
+        }
+      ],
+      "video": null
+    },
+    {
+      "title": "Masaż odchudzający bańką chińską całego ciała",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p> Opis masażu jak wyżej obejmujący całe ciało: plecy, ramiona, brzuch, uda, łydki i pośladki. </p>"
+        }
+      ],
+      "prices": [
+        {
+          "group": null,
+          "label": "1h 30min",
+          "price": "200zł"
+        }
+      ],
+      "video": null
+    },
+    {
+      "title": "Masaż sportowy",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p> Intensywny masaż na naprzemiennie napiętych i rozluźnionych mięśniach. Polega na szybkich oklepujących, ugniatających i roztrząsających ruchach. Działa mocno przekrwiennie i dotleniająco na mięśnie, uelastycznia skórę, pomaga z usunięciem cellulitu i pobudza do spalania tkanki tłuszczowej. Nie jest to masaż relaksacyjny, po masażu może wystąpić zakwas mięśni co sugeruje jego intensywność i skuteczność. </p>"
+        }
+      ],
+      "prices": [
+        {
+          "group": null,
+          "label": "30min",
+          "price": "80zł"
+        }
+      ],
+      "video": null
+    },
+    {
+      "title": "Fala uderzeniowa – uderzenie w cellulit - połączona z masażem bańką lub ręcznym masażem drenującym",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p> Zabieg leczy nawet cellulit zwłókniały III i IV stopnia oraz niweluje miejscową otyłość. Cellulit stał się poważnym problemem społeczeństwa, dotyka aż 80%-90% wszystkich kobiet. Jednym z rewolucyjnych sposobów na pozbycie się uporczywego cellulitu w ostatnich latach okazało się zastosowanie właśnie fali uderzeniowej o wysokiej energii. Metoda ta przynosi nie tylko długotrwałe efekty, ale jest również w pełni bezpieczna, nieinwazyjna i bezbolesna. Zabieg leczy nawet cellulit zwłókniały III i IV stopnia oraz niweluje miejscową otyłość. </p><h3>Wskazania:</h3><ul><li>cellulit, w tym III i IV stopnia</li><li>wiotka skóra (brzuch, uda, okolica pośladków)</li><li>miejscowa otyłość</li><li>nierówności skóry po przebytej liposukcji</li><li>obrzęki kończyn dolnych</li></ul><h3>Jak wygląda zabieg fali akustycznej?</h3><p>Zabieg falami akustycznymi rozpoczyna się od konsultacji z pacjentem i wybrania obszaru terapii. Następnie na obszar zabiegowy rozprowadzany jest żel dla lepszego\n                                    przewodzenia fal akustycznych. Głowica urządzenia przykładana jest do miejsca zabiegowego, po czym rozpoczyna się zabieg, który jest bezbolesny i nie wymaga rekonwalescencji. Fala akustyczna (RSWT) rozchodzi się promieniście\n                                    w tkankach, penetrując je do głębokości ok. 3,5 cm.</p><h3>Kiedy efekty?</h3><p>Aby uzyskać optymalne efekty zaleca się serię 8-12 zabiegów, wykonywanych co 5-7 dni. Już po pierwszym zabiegu można zaobserwować większe napięcie skóry. Najlepsze efekty widoczne\n                                    są nawet 2 – 3 miesiące po ostatnim zabiegu (tyle trwa nowa produkcja kolagenu).</p><p>Co uzyskamy po serii zabiegów?</p><p>Zastosowanie zabiegu falą akustyczną na skórę powoduje rozluźnienie tkanki łącznej i zwiększenie\n                                    jędrności naskórka. Tym samym poprawia lokalne krążenie krwi w tkankach, a stymulując rozpad komórek tłuszczowych powoduje zmniejszenie ich objętości. W efekcie dochodzi do produkcji nowego zwartego kolagenu powodującego\n                                    ponowne napięcie i jędrność skóry. Co w konsekwencji skutkuje redukcją cellulitu oraz widocznym wysmukleniem sylwetki w miejscach objętych zabiegiem.</p><h3>Korzyści płynące z zabiegu falą:</h3><ul><li>zlikwidowanie cellulitu</li><li>poprawa elastyczności, jędrności i napięcia skóry</li><li>rozbicie tkanki tłuszczowej</li><li>zmniejszenie obwodu ciała w miejscach poddanych terapii</li><li>redukcja rozstępów pociążowych</li><li>likwidacja obrzęków</li></ul><h3>Przeciwwskazania:</h3><ul><li>ciąża i okres karmienia</li><li>zakrzepica</li><li>zaburzenia krzepliwości krwi (hemofilia)</li><li>choroby nowotworowe</li><li>dzieci dorastające (poniżej 18 roku życia za zgodą rodziców lub wg zaleceń lekarza)</li><li>leczenie kortyzonem (6 tygodni\n                                    przed datą pierwszego zabiegu)</li><li>przyjmowanie leków przeciwzakrzepowych</li><li>osteoporoza</li></ul><p> Najistotniejszą zaletą fali akustycznej jest jej wysoka skuteczność, co potwierdzają liczne badania kliniczne. Z naszego doświadczenia wiemy, że efekty są zadowalające już od pierwszych zabiegów. A po całej serii otrzymujemy spektakularne rezultaty, widoczne ujędrnienie skóry, redukcję tkanki tłuszczowej i cellulitu. </p>"
+        }
+      ],
+      "prices": [
+        {
+          "group": "Brzuch i boczki",
+          "label": "1x",
+          "price": "150zł"
+        },
+        {
+          "group": "Brzuch i boczki",
+          "label": "5x",
+          "price": "650zł"
+        },
+        {
+          "group": "Uda i pośladki",
+          "label": "1x",
+          "price": "150zł"
+        },
+        {
+          "group": "Uda i pośladki",
+          "label": "5x",
+          "price": "650zł"
+        }
+      ],
+      "video": "YpRLiBhB2Rw"
+    },
+    {
+      "title": "Tr-Therapy Beauty – wysmuklenie sylwetki",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p> <strong>TR-BEAUTY</strong> to nieinwazyjny zabieg, który za pomocą najsilniejszej, monopolarnej fali radiowej głęboko regeneruje skórę właściwą i tkankę podskórną bez uszkodzenia zewnętrznej jej warstwy. Fala radiowa wysokiej częstotliwości wydobywa maksimum możliwości regeneracyjnych z Twojego ciała, przy czym zabieg jest tak odprężający i odstresowujący, że odczuwasz wewnętrzny spokój, relaks i dobre samopoczucie. Modeluje i wysmukla ciało, zwalcza cellulit, redukuje rozstępy, a nawet unosi pośladki i liftinguje biust. A do tego odpręża, zmniejsza napięcia mięśniowe i wprowadza w stan głębokiego relaksu. </p><h3>Jak to działa?</h3><ul><li>Monopolarna fala radiowa wysokiej częstotliwości zastosowana w TR-BEAUTY poprawia mikrokrążenie, usprawnia transport tlenu i metabolizm komórkowy.</li><li>Zwiększa drenaż limfatyczny,\n                                    redukując obrzęki i zakwaszenie organizmu.</li><li>Ponieważ podnosi wewnętrzną temperaturę ciała, powoduje redukcję złogów tłuszczu, konturując sylwetkę i zapobiegając tworzeniu się nowych złogów w miejscach problematycznych.</li><li>Efekt termiczny obkurcza poluzowane z wiekiem włókna kolagenowe, zagęszcza je oraz pobudza syntezę nowego kolagenu, elastyny i komórek macierzystych. W ten sposób poprawia gęstość skóry zarówno ciała jak i twarzy.</li></ul><p> <strong>W obrębie ciała TR-BEAUTY</strong> daje spektakularne efekty w nieinwazyjnym modelowaniu sylwetki, redukcji tkanki tłuszczowej oraz eliminacji obrzęków. Jest często wykonywany, aby napiąć i ujędrnić wiotką skórę ramion, pośladków czy brzucha. Stosuje się go po ciąży, odchudzaniu lub jako zabieg odmładzający sylwetkę. Ponieważ eliminuje tkankę tłuszczową możemy za jego pomocą wyszczuplić miejscowo ciało. Genialnie działa na obrzęki, zastoje limfatyczne, redukuje uczucie „ciężkich nóg”. Uwaga! Dobroczynne działanie <strong>TR-BEAUTY</strong> jest tak szerokie, że stosujemy to urządzenie nawet do nieinwazyjnego liftingu biustu! W trakcie kilku zabiegów napinamy i ujędrniamy skórę piersi, unosząc je stopniowo. To jeden z nielicznych zabiegów estetycznych, który można wykonywać w tym rejonie. </p><p> Seria zabiegów jest także skuteczna w terapii cellulitu, <strong>TR-BEAUTY</strong> radzi sobie zarówno z cellulitem wodnym, jak i tłuszczowym, redukuje zwłóknienia, dlatego może być stosowany nawet na ciężkie formy skórki pomarańczowej. To nie koniec jego możliwości. Terapia monopolarną falą radiową jest wskazana do leczenia blizn i rozstępów ze względu na swoje głębokie działanie regeneracyjne na poziomie skóry właściwej. Jesteśmy w stanie za jego pomocą odmładzać nawet skórę dłoni, a nawet wykonywać relaksująco-drenujące zabiegi na stopy, które nazywane są w refleksologii „drugim mózgiem”, a na pewno znajdujące się na nich receptory mają wpływ na samopoczucie, pracę układu limfatycznego i krwionośnego. Najwyższa zastosowana moc i szeroki zakres pracy czynią z systemu <strong>TR-BEAUTY</strong> niezwykle skuteczne rozwiązanie w walce z upływającym czasem, dając przyjemne relaksujące uczucie ciepła podczas trwania całego zabiegu. Bo zabieg jest skuteczny, a przy tym bardzo przyjemny. Skuteczny i zawsze przyjemny zabieg w stylu wellness. </p><p> Ponieważ zabiegi są biologicznie zgodne z fizjologią organizmu, możesz z nich korzystać nawet codziennie, nie ma przeciwwskazań jeśli chodzi o częstotliwość. Wręcz zaleca się krótkie, ale intensywne serie, dzięki którym nie musisz długo czekać na efekty. Ponieważ fale radiowe nie oddziałują na melaninę, <strong>TR-BEAUTY</strong> to zabieg całoroczny.</p><h3>Najskuteczniejsza fala radiowa? Monopolarna!</h3><p>TR-BEAUTY wykorzystuje siłę monopolarnej fali radiowej, która jest uważana za najskuteczniejszą w kosmetologii i medycynie estetycznej. Jednobiegunowa\n                                    fala dociera najgłębiej, bo aż do skóry właściwej i tkanki podskórnej na głębokość ok. 4 cm. Radiofrekwencja monopolarna daje największy efekt termiczny. Po prostu podgrzewa tkanki do wysokich temperatur: 45-55 stopni\n                                    Celsjusza, co wywołuje intensywną przebudowę włókien podporowych skóry, zwłaszcza kolagenu. Wiotczejące z wiekiem włókna kolagenowe pod wpływem TR-BEAUTY obkurczają się i zagęszczają, a skóra widocznie napina się i\n                                    wygładza. Podniesienie temperatury wewnątrz tkanek uruchamia zwiększoną produkcję nowego kolagenu, która trwa jeszcze przez kilka miesięcy po terapii. Dlatego ostateczne efekty ujędrnienia i zagęszczenia skóry oceniamy\n                                    po ok. 3 miesiącach. Fala monopolarna daje największe efekty anti-aging w porównaniu do innych fal radiowych np. bipolarnych czy multipolarnych. Silny efekt termiczny rozszerza naczynia krwionośne, w rezultacie osiągamy\n                                    lepsze ukrwienie, dotlenienie i odżywienie tkanek. Błony komórkowe zwiększają swoją przepuszczalność, poprawia się ich metabolizm, dochodzi do szybszego usuwania toksyn i złogów tłuszczowych. Energia cieplna podnosi\n                                    dodatkowo liczbę leukocytów, dzięki czemu zmniejsza się napięcie mięśniowe i pobudliwość nerwowa. Dlatego w trakcie zabiegu ciało przestaje być spięte, pojawia się odprężenie jak po relaksacyjnym masażu oraz ogólne\n                                    dobre samopoczucie.</p><h3>Wskazania:</h3><h3>Ciało</h3><ul><li>Wiotkość, utrata elastyczności i jędrności skóry związana ze starzeniem, po ciąży lub w trakcie/po odchudzaniu</li><li>Opadający biust, wiotka skóra piersi</li><li>Wiotczenie skóry ramion, zwisająca\n                                    skóra tzw. pelikany</li><li>Cellulit wodny i tłuszczowy, także ze zwłóknieniami</li><li>Rozstępy i blizny</li><li>Opadające pośladki</li><li>Wiotka, luźna skóra na brzuchu</li><li>Nadmiar tkanki tłuszczowej w rejonie brzucha,\n                                    bioder, nóg, ramion, pośladków</li><li>Zastoje limfatyczne, tzw. ciężkie nogi</li><li>Starzejące się dłonie</li><li>Przygotowanie do zabiegów chirurgii plastycznej np. liposukcji, plastyki brzucha, liftingu pośladków, mammoplastyki\n                                    (zmniejszenia piersi), powiększania piersi</li><li>Regeneracja skóry po zabiegach chirurgii plastycznej</li><li>Wsparcie terapii łysienia oraz wzmacniających włosy</li><li>Stres, napięcie mięśni i związane z tym złe samopoczucie</li></ul><h3>W obrębie ciała TR-BEAUTY daje następujące efekty:</h3><ul><li>Napięcie, ujędrnienie i uelastycznienie skóry, która wiotczeje z wiekiem lub straciła swoją dobrą jakość po ciąży lub w trakcie/po odchudzaniu\n                                    • Uniesienie, lifting biustu</li><li>Ujędrnienie skóry ramion, redukcja tzw. pelikanów, czyli nadmiarów wiotkiej skóry</li><li>Redukcja cellulitu wodnego i tłuszczowego, także ze zwłóknieniami</li><li>Uniesienie, lifting\n                                    pośladków</li><li>Spłaszczenie brzucha, napięcie i ujędrnienie skóry na brzuchu</li><li>Wysmuklenie i modelowanie sylwetki m.in. w rejonie brzucha, bioder, nóg, ramion, pośladków</li><li>Likwidacja zastojów limfatycznych, zmniejszenie obwodów</li><li>Odmłodzenie dłoni (nawilżenie, ujędrnienie i napięcie skóry, poprawa kolorytu)</li><li>Lepsza jakość skóry przed zabiegami chirurgii plastycznej np. przed liposukcją, plastyką brzucha, liftingiem pośladków, mammoplastyką (zmniejszenia piersi), powiększaniem piersi itd.</li><li>Szybsza regeneracja\n                                    skóry po zabiegach chirurgii plastycznej</li><li>Większa efektywność terapii łysienia oraz wzmacniających włosy</li></ul><h3>Przeciwwskazaniami są ciąża, nowotwór, rozrusznik serca, zakrzepica żylna oraz metalowe przedmioty lub implanty w miejscu zastosowania.</h3>"
+        }
+      ],
+      "prices": [
+        {
+          "group": null,
+          "label": "1h",
+          "price": "200zł"
+        }
+      ],
+      "video": "lWl1oh87ijc"
+    }
+  ]
+}

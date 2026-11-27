@@ -1,0 +1,71 @@
+{
+  "caption": "Centrum Medyczne FizjoMedica",
+  "groups": [
+    {
+      "title": "Budynek i recepcja",
+      "images": [
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_01.jpg",
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_02.jpg",
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_03.jpg",
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_04.jpg",
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_05.jpg",
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_06.jpg",
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_08.jpg"
+      ]
+    },
+    {
+      "title": "Poczekalnia i strefa pacjenta",
+      "images": [
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_07.jpg",
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_09.jpg",
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_33.jpg",
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_10.jpg",
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_11.jpg",
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_25.jpg",
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_31.jpg",
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_32.jpg"
+      ]
+    },
+    {
+      "title": "Sala kinezyterapii",
+      "images": [
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_12.jpg",
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_13.jpg",
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_14.jpg",
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_15.jpg"
+      ]
+    },
+    {
+      "title": "Gabinety fizykoterapii",
+      "images": [
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_16.jpg",
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_17.jpg",
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_18.jpg",
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_19.jpg",
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_20.jpg",
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_21.jpg",
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_22.jpg",
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_23.jpg",
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_24.jpg"
+      ]
+    },
+    {
+      "title": "Hydroterapia",
+      "images": [
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_26.jpg",
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_27.jpg"
+      ]
+    },
+    {
+      "title": "Gabinety masażu i SPA",
+      "images": [
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_28.jpg",
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_29.jpg",
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_30.jpg",
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_34.jpg",
+        "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_35.jpg"
+      ]
+    }
+  ],
+  "film": "a4S70yN7FvM"
+}

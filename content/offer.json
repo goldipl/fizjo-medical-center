@@ -1,0 +1,285 @@
+{
+  "categories": [
+    {
+      "id": "terapia-ruchowa",
+      "title": "Kinezyterapia i terapia manualna",
+      "description": "Ćwiczenia lecznicze, terapia manualna i metody pracy z ciałem prowadzone indywidualnie przez fizjoterapeutę."
+    },
+    {
+      "id": "fizykoterapia",
+      "title": "Fizykoterapia",
+      "description": "Zabiegi z wykorzystaniem prądu, pola magnetycznego, ultradźwięków, światła, zimna, wody i fali uderzeniowej."
+    },
+    {
+      "id": "masaz",
+      "title": "Masaż",
+      "description": "Masaż leczniczy oraz masaże dla kobiet w ciąży, mam karmiących piersią i niemowląt."
+    }
+  ],
+  "sections": [
+    {
+      "id": "terapia-czaszkowo-krzyzowa-tck",
+      "title": "Terapia czaszkowo-krzyżowa (TCK)",
+      "category": "terapia-ruchowa",
+      "summary": "Delikatna, nieinwazyjna forma osteopatii, która wspiera naturalne zdolności samoregulacji i gojenia organizmu – dla dzieci i dorosłych.",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p> <strong>TERAPIA CZASZKOWO-KRZYŻOWA (TCK)</strong> jest delikatną i nieinwazyjną formą osteopatii, która może poprawiać naturalne możliwości samoregulacji i gojenia się ustroju. Terapia TCK poprzez delikatny dotyk i odpowiednie chwyty terapeutyczne rozluźnia obszary objęte dysfunkcją i korzystnie wpływa na stan zdrowia pacjenta. </p><p> W czasie terapii uruchamiane są naturalne siły uzdrawiające organizm oraz wzmacnia się jego odporność. Uzyskujemy również działanie przeciwbólowe oraz przeciwzapalne, czego skutkiem jest zmniejszenie lub całkowite usunięcie występujących dotychczas dolegliwości. </p><p> Podczas terapii można wyczuć przepływ płynu mózgowo-rdzeniowego. Ma to znaczenie podczas diagnozowania problemów pacjenta. Analizuje się długość, siłę, amplitudę oraz symetrię ruchu płynu. Niska amplituda wskazuje na niski poziom witalności, brak symetrii może wskazywać gdzie znajdują się różne problemy (dysfunkcje somatyczne, ogniska zapalne, traumy, blizny). Za pomocą różnych technik można doprowadzić do rozwiązania konkretnego problemu lub pracować nad przywróceniem symetrii co będzie powodowało samoleczenie organizmu. </p>"
+        },
+        {
+          "type": "image",
+          "src": "/assets/img/face01.jpg",
+          "alt": "TERAPIA CZASZKOWO-KRZYŻOWA (TCK)"
+        },
+        {
+          "type": "html",
+          "html": "<p> Po terapii pacjent odczuwa głębokie rozluźnienie i odprężenie, poprawie ulega samopoczucie oraz dotlenienie organizmu. Osoby zestresowane uspokajają się i lepiej radzą sobie z kontrolą stresu. Zdarza się, że w trakcie lub po zabiegu pojawiają się różne reakcje emocjonalne w postaci np. śmiechu lub płaczu, co jest naturalną, fizjologiczną reakcją organizmu. Pacjenci często określają efekty po terapii jako reorganizację w ich ciele, dzięki której mają poczucie wewnętrznego porządku, dzięki któremu mogą lepiej korzystać z zasobów swojego organizmu. </p><p> Podczas terapii organizm odkrywa zapisaną matrycę zdrowia i uruchamia samouzdrawianie. Ta matryca jest zlokalizowana w płynie mózgowo-rdzeniowym, a poprzez pracę terapeutyczną można do niej dotrzeć. </p><p> Terapeuta jedynie wspomaga proces uzdrawiania, a poprzez pracę manualną pozwala pacjentowi dotrzeć do własnej matrycy zdrowia. </p><p> Terapia czaszkowo-krzyżowa znajduje zastosowanie w wielu dziedzinach medycyny, ponieważ oddziałuje na funkcję układu nerwowego, pokarmowego, oddechowego, limfatycznego, endokrynologicznego oraz kostno-mięśniowego. </p><p> Niezależnie od wieku pacjenta, wskazania obejmują: </p><ul> <li>dolegliwości związane z nadmiernym stresem, kłopoty z koncentracją, dysleksja, wady wymowy, zgrzytanie zębami, chroniczne zmęczenie, zaburzenia snu, problemy z ciśnieniem, tiki nerwowe.</li> <li>schorzenia psychosomatyczne (np. depresja, nerwice, traumy z przeszłości),</li> <li>problemy neurologiczne (np. bóle i zawroty głowy, migreny, omdlenia, urazy mózgu i rdzenia kręgowego, stwardnienie rozsiane, choroba Parkinsona, neuralgie),</li> <li>schorzenia układu kostno-mięśniowego (zespoły bólowe kręgosłupa, bóle pleców, rwa kulszowa, skoliozy, przeciążeniowe i pourazowe bóle stawów obwodowych i kręgosłupa, wzmożone napięcie mięśni),</li> <li>zaburzenia układu pokarmowego (zespół jelita wrażliwego, wzdęcia i zaparcia, bóle brzucha), </li> <li>zaburzenia endokrynologiczne,</li> <li>problemy z oddychaniem (np. zaburzona praca przepony, astma),</li> <li>dolegliwości bólowe niewiadomego pochodzenia, które nie ustępują mimo stosowania innych form terapii.</li> </ul>"
+        }
+      ]
+    },
+    {
+      "id": "elektroterapia-prady-lecznicze",
+      "title": "Elektroterapia – prądy lecznicze",
+      "category": "fizykoterapia",
+      "summary": "Prądy lecznicze (m.in. TENS, interferencyjne, diadynamiczne, prąd Kotza) o działaniu przeciwbólowym, przeciwobrzękowym i stymulującym mięśnie.",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<h3>Prądy interferencyjne – NEMEC</h3><h3>Zastosowanie lecznicze:</h3><ul> <li>zespoły bólowe w przebiegu choroby zwyrodnieniowej stawów kręgosłupa</li> <li>dyskopatie</li> <li>choroby zwyrodnieniowe stawów</li> <li>bóle stawów w przebiegu RZS i ZZSK</li> <li>nerwobóle i zespoły uciskowe</li> <li>zapalenia okołostawowe</li> <li>zespoły naczyniowe</li> <li>stany po urazach narządu ruchu</li> <li>zespoły przebiegające ze wzmożonym napięciem mięśniowym</li> <li>zaburzenia wegetatywne</li> <li>obrzęki, wynaczynienia podskórne i śródmięśniowe</li> </ul><h3>Prąd impulsowy TENS</h3><h3>Zastosowanie lecznicze:</h3><ul> <li>dyskopatie</li> <li>choroby zwyrodnieniowe stawów</li> <li>bóle stawów i zespoły bólowe w przebiegu RZS i ZZSK</li> <li>nerwobóle</li> <li>zespoły uciskowe</li> <li>zapalenie okołostawowe</li> <li>półpasiec</li> <li>ból pooperacyjny</li> <li>inne zespoły bólowe oprócz bólu pochodzenia nowotworowego</li> <li>częściowe uszkodzenie włókien nerwowych aferentnych (torowanie)</li> <li>zaniki mięśni z unieruchomienia oraz z częściowego odnerwienia</li> <li>przyspieszenie zrostu kostnego</li> <li>leczenie ran</li> </ul><h3>Prąd Kotz’a - rosyjska stymulacja</h3><p><strong>Wpływ biologiczny: </strong>skurcz mięśni szkieletowych.</p><h3>Zastosowanie lecznicze:</h3><ul> <li>zaniki mięśniowe z unieruchomienia</li> <li>trening mięśniowy</li> <li>modelowanie sylwetki</li> <li>lipoliza</li> <li>zmniejszenie cellulitu</li> </ul><h3>Prądy diadynamiczne</h3><p><strong>Wpływ biologiczny: </strong>łagodzenie bólu, poprawa krążenia obwodowego, normalizacja aktywności układu wegetatywnego, relaksacja mięśni, przyspieszenie resorpcji krwiaków i obrzęku.</p><h3>Zastosowanie lecznicze:</h3><ul> <li>zespoły bólowe w przebiegu choroby zwyrodnieniowej stawów kręgosłupa</li> <li>dyskopatie</li> <li>choroby zwyrodnieniowe stawów</li> <li>nerwobóle i zespoły uciskowe</li> <li>zapalenie okołostawowe</li> <li>zespoły naczyniowe</li> <li>stany po urazach narządu ruchu</li> <li>zespoły przebiegające ze wzmożonym napięciem mięśniowym</li> <li>zaburzenia wegetatywne</li> <li>odmroziny</li> <li>obrzęki, wynaczynienia podskórne i śródmięśniowe</li> <li>odma, rozedma podskórna</li> </ul><h3>Tonoliza</h3><p><strong>Wpływ biologiczny: </strong>przywracanie równowagi fizjologicznej mięśni, włączenie układu hamującego odruch na rozciąganie przez pobudzanie narządu Golgiego, uczynnianie nowych połączeń synaptycznych.</p><h3>Zastosowanie lecznicze:</h3><ul> <li>stymulacja mięśni porażonych spastycznie przy uszkodzeniu Ośrodkowego Układu Nerwowego </li> </ul><h3>Prądy impulsowe – prostokątny</h3><p><strong>Wpływ biologiczny: </strong>stymulacja mięśni i nerwów.</p><h3>Zastosowanie lecznicze:</h3><ul> <li>elektrostymulacja nerwów</li> <li>elektrostymulacja mięśni szkieletowych zdrowych lub nieznacznie odnerwionych</li> <li>elektrodiagnostyka, wykreślanie krzywej I/t</li> </ul><h3>Prądy impulsowe – trójkątny</h3><p><strong>Wpływ biologiczny: </strong>stymulacja mięśni i nerwów.</p><h3>Zastosowanie lecznicze:</h3><ul> <li>elektrostymulacja mięśniówki gładkiej np. elektrostymulacja w przypadku atonii pooperacyjnej pęcherza moczowego i jelit, leczenie zaparć spastycznych i atonicznych </li> <li>elektrostymulacja mięśni szkieletowych odnerwionych</li> <li>elektrodiagnostyka, wykreślanie krzywej I/t</li> </ul><h3>Unipolarny prąd falujący</h3><p><strong>Wpływ biologiczny: </strong>łagodzenie bólu, wzmocnienie siły mięśniowej, usprawnienie krążenia.</p><h3>Zastosowanie lecznicze:</h3><ul> <li>ostry/przewlekły ból o znanej etiologii</li> <li>podawanie leku (jonoforeza)</li> <li>zaburzenia krążenia</li> <li>obrzęki</li> <li>krwiaki</li> <li>trening siły mięśniowej</li> </ul><h3>Prąd galwaniczny</h3><p><strong>Wpływ biologiczny: </strong>rozszerzenie naczyń obwodowych, ruch jonów w tkankach. </p><h3>Zastosowanie lecznicze:</h3><ul> <li>podawanie leku (jonoforeza)</li> <li>zaburzenia krążenia </li> <li>diagnostyka wewnętrznych ognisk zapalnych (galwanopalpacja)</li> </ul><h3>Mikroprądy</h3><p><strong>Wpływ biologiczny: </strong>przywracanie równowagi elektrycznej komórek i tkanek, usprawnienie krążenia w naczyniach włosowatych, wspomaganie procesów regeneracji komórek i tkanek, przyspieszenie rozpadu i eliminacja kwasu mlekowego i substancji bólowych.</p><h3>Zastosowanie lecznicze:</h3><ul> <li>ostry/przewlekły ból o znanej etiologii</li> <li>choroba zwyrodnieniowa stawów kończyn/kręgosłupa</li> <li>utrudniony zrost kostny</li> <li>trudno gojące się rany</li> <li>urazy tkanek miękkich okołostawowych</li> <li>odleżyny</li> <li>owrzodzenia</li> <li>kosmetyka twarzy</li> </ul><h3>Przeciwwskazania do elektroterapii</h3><ul> <li>pacjenci z wszczepionymi urządzeniami elektronicznymi (np. rozrusznikiem serca) – zabiegi na tułowiu i klatce piersiowej</li> <li>pacjenci z wszczepionymi implantami (np. endoprotezy, śruby kostne) powinni być konsultowani przez lekarza przed rozpoczęciem zabiegów</li> <li>infekcje i procesy zapalne w stanie ostrym</li> <li>zakrzepowe zapalenie żył</li> <li>zagrożenie zatorem</li> <li>choroby z możliwością krwawień</li> <li>ciąża (rejon brzucha i dolnego odcinka kręgosłupa)</li> <li>zaburzenia czucia</li> <li>ból o nieznanej etiologii</li> <li>aktywny nowotwór w obszarze leczenia</li> <li>aktywna gruźlica</li> <li>choroby przebiegające z gorączką</li> <li>powierzchowne implanty metalowe – zachować szczególną ostrożność</li> <li>miażdżyca zarostowa tętnic w okresie II b-IV wg. Fontaine’a</li> <li>zmiany skórne w miejscu przyłożenia elektrod</li> <li>przypadki, w których skóra nie może być zwilżana</li> </ul>"
+        }
+      ]
+    },
+    {
+      "id": "magnoterapia",
+      "title": "Magnetoterapia",
+      "category": "fizykoterapia",
+      "summary": "Leczenie pulsującym polem magnetycznym niskiej częstotliwości – głębokie działanie m.in. przy opóźnionym zroście kostnym i chorobie zwyrodnieniowej stawów.",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Magnetoterapia jest skuteczną metodą leczenia pulsującym polem magnetycznym niskiej częstotliwości. Leczenie polem magnetycznym zostało odkryte już ponad 100 lat temu przez Jamesa Maxwella. Spośród wszystkich metod fizykoterapii - magnetoterapię wyróżnia głębokie, a nie tylko powierzchowne, oddziaływanie na organizm. </p><h3>Wskazania:</h3><ul> <li>opóźniony zrost kostny</li> <li>staw rzekomy</li> <li>osteoporoza</li> <li>choroba zwyrodnieniowa stawów</li> <li>reumatoidalne zapalenie stawów</li> <li>owrzodzenia i zmiany troficzne podudzi</li> <li>infekcje bakteryjne skóry i tkanek miękkich</li> <li>bliznowce</li> <li>stan po udarze mózgu</li> <li>migrena i bóle naczynioruchowe głowy</li> <li>zaburzenia czynności nerwów czaszkowych i obwodowych</li> <li>stwardnienie rozsiane</li> <li>choroby infekcyjne rogówki</li> <li>zanik nerwu wzrokowego</li> <li>nadciśnienie tętnicze</li> <li>choroba niedokrwienna serca</li> <li>zaburzenia rytmu serca</li> <li>nadwrażliwe jelito grube</li> <li>przewlekłe zapalenie trzustki</li> </ul><h3>Przeciwwskazania:</h3><ul> <li>ciąża</li> <li>choroba nowotworowa</li> <li>czynna gruźlica</li> <li>cukrzyca młodzieńcza</li> <li>krwawienia z przewodu pokarmowego</li> <li>ciężkie infekcje</li> <li>obecność elektronicznych implantów (np. rozrusznik serca)</li> </ul>"
+        }
+      ]
+    },
+    {
+      "id": "terapia-ultradzwiekowa",
+      "title": "Terapia ultradźwiękowa",
+      "category": "fizykoterapia",
+      "summary": "Ultradźwięki i fonoforeza – przyspieszają gojenie tkanek, zmniejszają ból, obrzęki i napięcie mięśni.",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Ultradźwiękami określa się drgania mechaniczne o częstotliwości przekraczającej granicę słyszalności ucha ludzkiego. W fizykoterapii stosuje się głównie częstotliwości od 0,8 do 3,5 MHz. Efekt terapeutyczny powstaje dzięki pochłanianiu energii przez tkanki w trakcie zabiegu nadźwiękawiania.</p><p><strong>Wpływ biologiczny:</strong> wzrost syntezy kolagenu i elastyny, czyli włókien zapewniających elastyczność skóry, przyspieszenie syntezy DNA, redukcja rozstępów, rozszerzenie naczyń krwionośnych i przekrwienie narządów, wewnątrzkomórkowy wzrost syntezy wapnia, zmiany w szybkości przewodzenia włókien nerwowych. </p><p>Powyższe skutki biologiczne są podstawą leczniczego działania ultradźwięków, które wywołują w organizmie określone skutki terapeutyczne.</p><h3>Wskazania do terapii ultradźwiękowej:</h3><ul> <li>stany zapalne</li> <li>zespoły bólowe: <ul> <li>w przebiegu choroby zwyrodnieniowej stawów</li> <li>bóle kręgosłupa </li> <li>zespół bólowy rwy kulszowej</li> <li>zespół bolesnego barku</li> <li>zespół bolesnego łokcia</li> <li>bóle fantomowe</li> </ul> </li> <li>obrzęki</li> <li>choroby zwyrodnieniowe stawów</li> <li>nerwobóle</li> <li>szczękościsk</li> <li>blizny</li> <li>owrzodzenie goleni</li> <li>w celu przyspieszenia zdrowienia tkanek</li> <li>do odbudowy i poprawy krążenia</li> <li>w celu zwiększenia rozciągliwości tkanki łącznej</li> <li>w przypadku przyspieszenia zrostu kostnego</li> <li>zmniejszają napięcie mięśni, ścięgien i więzadeł</li> <li>podawanie leku - fonoforeza</li> </ul><p>Ultradźwięki wykorzystuje się również w zabiegu fonoforezy, nieinwazyjnym zabiegu wprowadzania leku do organizmu. W celu wzmocnienia działania ultradźwięków, zamiast tradycyjnego środka sprzęgającego, stosuje się żel zawierający substancje czynne − przeciwzapalne, przeciwbólowe, poprawiające ukrwienie lub ułatwiające uelastycznienie blizn. Wprowadzanie ich do tkanek za pomocą ultradźwięków zapewnia szybsze i głębsze wnikanie substancji leczniczych.</p><h3>Przeciwwskazania:</h3><ul> <li>nowotwory</li> <li>ciąża</li> <li>czynne procesy gruźlicze</li> <li>skazy krwotoczne</li> <li>ostre procesy zapalne i stany gorączkowe</li> <li>cukrzyca (spadek poziomu glukozy we krwi)</li> <li>zakrzepowe zapalenie żył</li> <li>wszczepione elektroniczne implanty, metalowe endoprotezy, stymulatory serca</li> <li>neuropatie</li> </ul>"
+        }
+      ]
+    },
+    {
+      "id": "laseroterapia",
+      "title": "Laseroterapia",
+      "category": "fizykoterapia",
+      "summary": "Biostymulacja laserem (660 nm i 808 nm) stosowana w ortopedii, reumatologii, neurologii, dermatologii i medycynie sportowej.",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Terapeutyczne naświetlanie promieniowaniem laserowym w zakresie widzialnym R czerwone (dla długości fali 660 nm) i niewidzialnym IR podczerwone (dla długości fali 808 nm). </p><p>Ze względu na szerokie spektrum działania laser można stosować do leczenia schorzeń w wielu dziedzinach, m.in.:</p><ul> <li>ortopedii</li> <li>reumatologii</li> <li>neurologii</li> <li>dermatologii</li> <li>w medycynie sportowej</li> </ul><h3>Wskazania: </h3><ul> <li>przewlekłe stany zapalne stawów</li> <li>zespół bolesnego barku</li> <li>łokieć tenisisty</li> <li>zespół cieśni kanału nadgarstka</li> <li>zapalenie kaletek stawowych, pochewek ścięgnistych, powięzi</li> <li>wylewy podskórne (siniaki), stłuczenia</li> <li>utrudniony, przedłużający się zrost kości po złamaniach</li> <li>urazy stawów</li> <li>skręcenia, zwichnięcia</li> <li>kręcz szyi</li> <li>zespół Sudecka (okres I i II)</li> <li>zesztywniające zapalenie stawów kręgosłupa (ZZSK)</li> <li>reumatoidalne zapalenie stawów (RZS)</li> <li>koksartroza (zmiany zwyrodnieniowe stawów biodrowych)</li> <li>gonartroza (zmiany zwyrodnieniowe stawów kolanowych)</li> <li>spondyloartroza (zmiany zwyrodnieniowe kręgosłupa)</li> <li>zespoły przeciążenia mięśni</li> <li>nerwobóle nerwów obwodowych</li> <li>nerwobóle po przebytym półpaścu</li> <li>neuropatia cukrzycowa</li> <li>trudno gojące się rany i owrzodzenia</li> <li>rany pooperacyjne i poamputacyjne</li> <li>martwica skóry</li> <li>uszkodzenia skóry</li> <li>owrzodzenia podudzi, owrzodzenia troficzne</li> <li>oparzenia</li> <li>odmrożenia</li> <li>odleżyny</li> <li>blizny – niezwłóknione</li> <li>zmarszczki</li> <li>cellulitis</li> <li>rozstępy</li> <li>trądzik pospolity</li> <li>opryszczka zwykła</li> <li>afty</li> <li>łuszczyca</li> </ul><h3>Przeciwwskazania:</h3><ul> <li>choroby nowotworowe</li> <li>czynna gruźlica płuc</li> <li>skłonności do krwawień</li> <li>stany gorączkowe</li> <li>ciąża</li> <li>arytmia</li> <li>cukrzyca nieustabilizowana</li> </ul>"
+        }
+      ]
+    },
+    {
+      "id": "krioterapia",
+      "title": "Krioterapia",
+      "category": "fizykoterapia",
+      "summary": "Miejscowe leczenie zimnem – strumień par azotu o temperaturze –160°C uśmierza ból, łagodzi stan zapalny i zmniejsza obrzęki.",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Terapia zimnymi parami azotu - inaczej leczenie zimnem jest metodą coraz powszechniej stosowaną w wielu dziedzinach medycyny. Strumień pary azotu uzyskuje temperaturę -160°C. </p><p>Stosowanie kriostymulacji prowadzi do zmniejszenia zapotrzebowania organizmu na leczenie farmakologiczne. Zmniejszenie bólu aktywizuje chorego, poprawia jego kondycję psychiczną i zachęca do wykonywania ćwiczeń, których w stanie bólowym nie mógłby wykonać. Istotnym aspektem kriostymulacji jest doskonała tolerancja zabiegu. </p><p>U chorych leczonych tą metodą, znacznie zmniejszyła się liczba wykonywanych dostawowych blokad sterydowych. Dostawowe podawanie leku stanowi potencjalną możliwość zniszczenia chrząstki – nadmuch miejscowy jest nieinwazyjną metodą pozwalającą temu zapobiec. </p><p>W niektórych przypadkach dzięki kriostymulacji udaje się uniknąć zabiegu operacyjnego u chorych, u których ze względu na patologiczny rozrost błony maziowej, istniały wcześniej wskazania do wykonania synowektomii. Zabieg oziębiania powoduje mocne przegrzanie endogenne stawów aż do przekroczenia ciepłoty wyjściowej o około 30 - 40C i utrzymania się jej do 3-4 godzin.</p><h3>Po kuracji niskimi temperaturami następuje:</h3><ul> <li>Uśmierzenie bólu</li> <li>Obniżenie aktywności procesu zapalnego</li> <li>Obniżenie napięcia mięśni.</li> <li>Zmniejszanie się obrzęków</li> <li>Poprawa stanu klinicznego i funkcjonalnego polegająca na zwiększeniu zakresu ruchomości chłodzonych stawów i wzroście siły mięśniowej</li> <li>Złagodzenie stanów pooparzeniowych</li> <li>Skrócenie czasu leczenia kontuzji</li> </ul><h3>Wskazania:</h3><ul> <li>Reumatoidalne zapalenie stawów (RZS)</li> <li>Zesztywniające zapalenie stawów kręgosłupa (ZZSK)</li> <li>Schorzenia zwyrodnieniowe stawów</li> <li>Zespół kręgosłupa szyjnego</li> <li>Zapalenie okołostawowe</li> <li>Zespół bolesnego barku</li> <li>Dyskopatie</li> <li>Zespół Reitera</li> <li>Liszaj rumieniowaty</li> <li>Postrzał</li> <li>Tendopatie</li> <li>Mialgie</li> <li>Naderwania ścięgien, zapalenia okołościęgnowe, zapalenia ścięgien</li> <li>Zwichnięcia, skręcenia, złamania</li> <li>Obrzęki pooperacyjne</li> <li>Oparzenia</li> <li>Długo nie gojące się rany</li> </ul><h3>Przeciwwskazania:</h3><p>Pacjenci z niewydolnością krążenia obwodowego z następowym upośledzeniem trofiki skóry i tkanki podskórnej oraz z miejscowymi odmrożeniami.</p>"
+        }
+      ]
+    },
+    {
+      "id": "hydroterapia",
+      "title": "Hydroterapia",
+      "category": "fizykoterapia",
+      "summary": "Masaż wirowy kończyn górnych i dolnych – m.in. w przewlekłych stanach pourazowych, chorobach reumatycznych i zaburzeniach krążenia.",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Hydroterapia (wodolecznictwo) jest to metoda leczenia bodźcowego masażem wirowym polegająca na zewnętrznym stosowaniu wody. Podstawę leczniczego działania stanowi odpowiednia temperatura wody oraz ciśnienie użyte odpowiednio do rodzaju terapii. Hydroterapia jest stosowana od wieków jako forma leczenia.</p><h3>Wskazania:</h3><ul> <li>przewlekłe stany pourazowe</li> <li>przewlekłe zapalenie stawów</li> <li>zapalenia okołostawowe</li> <li>przykurcze bliznowate</li> <li>choroby reumatyczne</li> <li>zaburzenia krążenia obwodowego</li> <li>stany po chirurgicznym leczeniu żylaków</li> </ul><h3>Przeciwwskazania:</h3><ul> <li>ostre stany zapalne stawów i tkanek miękkich</li> <li>zaawansowana miażdżyca tętnic</li> <li>żylaki</li> <li>niewydolność krążenia</li> </ul>"
+        }
+      ]
+    },
+    {
+      "id": "swiatlolecznictwo",
+      "title": "Światłolecznictwo",
+      "category": "fizykoterapia",
+      "summary": "Lampy SOLLUX i BIOPTRON – światło o działaniu przeciwbólowym, przeciwzapalnym i biostymulującym.",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Światłolecznictwo wykorzystuje promieniowanie podczerwone, widzialne oraz nadfioletowe. </p><p><strong>Lampa SOLLUX</strong> stosowana jest w zabiegach ciepłoleczniczych. Filtr niebieski UV działa przeciwbólowo, ponadto stosuje się go w celu złagodzenia podrażnień skóry. Światło czerwone IR zaś łagodzi stany zapalne i przyśpiesza gojenie ran.</p><h3>Wskazania:</h3><ul> <li>zmiany zwyrodnieniowe stawów</li> <li>zespoły bólowe kręgosłupa</li> <li>przykurcze stawowe i mięśniowe</li> <li>kręcz szyi</li> </ul><h3>Przeciwwskazania:</h3><ul> <li>zaburzenia czucia skóry</li> <li>padaczka i stany psychotyczne</li> <li>nieodwracalne uszkodzenia skóry i naczyń tj. zmiany troficzne, miażdżyca tętnic oraz obrzęki </li> <li>świeże urazy grożące krwawieniem oraz choroby zakrzepowe np. zakrzepowe zapalenie żył </li> <li>skłonność do krwawień</li> <li>miesiączka (gdy zabieg stosowany jest w okolicach brzucha lub dołu kręgosłupa)</li> <li>ostre choroby gorączkowe</li> <li>czynna gruźlica płuc</li> <li>choroby nerek</li> <li>choroby nowotworowe</li> <li>stany wyniszczenia</li> <li>zaburzenia wydzielania wewnętrznego w tym nadczynność gruczołu tarczowego</li> <li>choroby układu krążenia w tym niewydolność układu krążenia</li> <li>choroba wieńcowa</li> <li>zaburzenia w ukrwieniu obwodowych części kończyn</li> <li>nadciśnienie tętnicze od II stopnia WHO</li> <li>wady serca</li> <li>ostre stany po wylewach krwawych</li> <li>ostre stany zapalne</li> <li>ciąża (gdy zabieg stosowany jest w okolicach brzucha lub dołu kręgosłupa)</li> </ul><h3>Terapia światłem BIOPTRON</h3><p>Wybitne właściwości charakterystyczne światła BIOPTRON umożliwiają mu penetrację nie tylko skóry lecz również tkanek pod nią. W ten sposób pozytywny efekt światła BIOPTRON nie jest ograniczony do leczonego miejsca skóry lecz ma także korzystny wpływ na cały organizm.</p><ul> <li>Poprawia mikrocyrkulację</li> <li>Harmonizuje procesy przemiany materii</li> <li>Wzmacnia system obrony organizmu</li> <li>Stymuluje procesy regeneracyjne i naprawcze całego organizmu</li> <li>Sprzyja gojeniu się ran</li> <li>Łagodzi ból, obniża jego natężenie</li> <li>Szeroki zakres i łatwość stosowania</li> <li>Bezbolesna i krótkotrwała kuracja</li> <li>Brak stwierdzonych skutków ubocznych</li> <li>Urządzenia produkowane w Szwajcarii</li> </ul><h3>Działanie lampy BIOPTRON:</h3><ul> <li>zaburzenia czucia skóry</li> <li>biostymulacyjne</li> <li>przeciwbólowe</li> <li>przeciwobrzękowe</li> <li>przeciwzapalne</li> <li>wirusobójcze</li> <li>bakteriobójcze</li> <li>przeciwnowotworowe</li> </ul><p>Brak przeciwwskazań do stosowania lampy BIOPTRON.</p>"
+        }
+      ]
+    },
+    {
+      "id": "kinezyterapia",
+      "title": "Kinezyterapia",
+      "category": "terapia-ruchowa",
+      "summary": "Ćwiczenia lecznicze i korekcyjne oraz metoda PNF – podstawa usprawniania niemal w każdej jednostce chorobowej.",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Ćwiczenia rehabilitacyjne, usprawniające, poprawiające postawę ciała i utrzymanie organizmu w odpowiedniej równowadze mięśniowo-stawowej. Stosowane niemal w każdej jednostce chorobowej.</p><ul> <li>ćwiczenia bierne</li> <li>ćwiczenia czynno-bierne</li> <li>ćwiczenia samowspomagane</li> <li>ćwiczenia w odciążeniu </li> <li>ćwiczenia czynne</li> <li>ćwiczenia z oporem</li> <li>ćwiczenia prowadzone</li> <li>redresje (usuwanie przykurczów stawowych)</li> <li>wyciągi</li> <li>ćwiczenia synergistyczne</li> <li>ćwiczenia oddechowe</li> <li>ćwiczenia relaksacyjne</li> <li>pionizacja i nauka chodzenia</li> <li>ćwiczenia izometryczne</li> <li>ćwiczenia korekcyjne niwelujące wadę postawy, utrwalające nawyk prawidłowego ustawienia ciała.</li> </ul><p>Specjalistyczne techniki kinezyterapii</p><p><strong>PNF (Proprioceptive Neuromuscular Facilitation)</strong> – proprioceptywne torowanie mięśniowo-nerwowe - metoda polega na nauce lub odtworzeniu prawidłowej funkcji ruchowej zaburzonej w przebiegu chorób neurologicznych lub ortopedycznych. Podstawą metody są złożone wzorce ruchowe dla kończyny górnej, kończyny dolnej, tułowia, szyi i głowy. Terapia PNF jest niezwykle przydatna w leczeniu osób po udarach, z niedowładem, w ponownej nauce operowania dłonią, powrocie mowy, oraz ponownej nauce chodu.</p><p>PNF to metoda kompleksowa: każdy zabieg kierowany jest do człowieka jako całości, a nie skupia się tylko na jednostkowym problemie czy pojedynczym fragmencie ciała. Głównym celem każdej sesji terapeutycznej jest pomoc pacjentowi w osiągnięciu najwyższego poziomu funkcjonalnego.</p>"
+        }
+      ]
+    },
+    {
+      "id": "masaz-leczniczy",
+      "title": "Masaż leczniczy",
+      "category": "masaz",
+      "summary": "Masaż klasyczny działający na mięśnie, stawy oraz krążenie krwi i limfy – dla zdrowia, urody i relaksu.",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Masaż należy do najstarszej dziedziny wiedzy medycznej i był stosowany już w Starożytności. Wywodzi się on z Indii i Chin, gdzie stanowił naturalną metodę leczenia. </p><p>Masaż jest formą terapii, która wykorzystuje wpływ energii mechanicznej i kinetycznej na tkanki w celu wywołania odczynu. Dla uzyskania odczynu w organizmie poprzez masaż klasyczny – ręczny wykorzystuje się różne techniki masażu, które uwzględniają specyfikę budowy oraz funkcję masowanych tkanek. Techniki te to m.in.: głaskanie, rozcieranie, ugniatanie, wałkowanie, wyciskanie, oklepywanie, wstrząsanie i wibracja.</p><p>Mechanizm działania masażu jest bardzo skomplikowany i można go podzielić na działanie lokalne (miejscowe), oraz na działanie centralne (ogólne).</p><p>Działanie lokalne masażu polega na mechanicznym przepływie krwi w naczyniach krwionośnych oraz chłonki w naczyniach chłonnych. Podczas masażu wytwarzane jest ciepło, które wpływa na rozszerzenie naczyń krwionośnych, a co za tym idzie – zwiększa przepływ krwi przez mięśnie, przyspieszając dostarczanie substancji odżywczych i równocześnie wydalając produkty przemiany materii.</p><p>Działanie centralne masażu polega na pobudzeniu układu nerwowego, który za pomocą odruchów i czynności koordynacyjnych kory mózgowej jest w stanie wpłynąć na wszystkie narządy i układy naszego organizmu. W czasie masażu do mózgu docierają miliony bodźców, które wywołują w odcinku kory mózgowej stan pobudzenia, który powoduje szybsze i bardziej sprawne wykonywanie czynności przez narządy wykonawcze organizmu. </p><p>Celem masażu klasycznego jest działanie na układ ruchu (mięśnie, ścięgna, torebki stawowe, okostną, kości) oraz na skórę, tkankę łączną, tkankę tłuszczową, zakończenia nerwowe w skórze, a także na układy krwionośny i chłonny. Pośrednio masaż klasyczny działa również na narządy wewnętrzne.</p><h3>Wskazania do masażu:</h3><h3>Dla zdrowia</h3><ul> <li>zlecenie lekarskie;</li> <li>wady postawy (kręgosłupa, kolan, stóp);</li> <li>bóle kręgosłupa różnego pochodzenia;</li> <li>choroby narządu ruchu takie jak: zespół bolesnego barku, łokieć tenisisty, zespół cieśni kanału nadgarstka, rwa kulszowa, dyskopatie itd.;</li> <li>zwichnięcia, skręcenia, złamania, stłuczenia;</li> <li>zapalenie podostre ścięgien, kaletek, pochewek, torebek;</li> <li>stany po wysiłku fizycznym;</li> <li>przykurcze, niedowłady, porażenia;</li> <li>psychonerwice;</li> <li>zaburzenia trofiki (i po unieruchomieniu);</li> <li>blizny;</li> <li>trudno gojące się rany;</li> <li>astma oskrzelowa w okresie międzynapadowym;</li> <li>stany przed i po operacji w obrębie klatki piersiowej;</li> <li>Mózgowe Porażenie Dziecięce;</li> <li>zapalenia i podrażnienia nerwów obwodowych i splotów nerwowych;</li> <li>niedowłady jelit (zaburzenia perystaltyki jelit);</li> <li>przewlekłe zaparcia;</li> <li>wzmocnienie mięśni brzucha po porodzie;</li> <li>choroby reumatyczne i zwyrodnieniowe;</li> <li>bóle przeciążeniowe będące wynikiem siedzącego trybu życia;</li> <li>przewlekła niewydolność krążenia, która jest częstą przyczyną obrzęków;</li> <li>odleżyny;</li> </ul><h3>Dla urody</h3><ul> <li>nadwaga, otyłość;</li> <li>poprawa kształtu i rzeźby sylwetki;</li> <li>likwidacja cellulitu;</li> <li>poprawa jędrności skóry i tkanek podskórnych;</li> <li>poprawa trofiki skóry i jej ogólnego wyglądu; </li> <li>zapobiega powstawaniu zmarszczek;</li> </ul><h3>Dla relaksu</h3><ul> <li>długotrwały wysiłek fizyczny lub psychiczny;</li> <li>stres</li> <li>ogólne przemęczenie organizmu;</li> <li>depresja;</li> <li>stany lękowe;</li> <li>nadpobudliwość;</li> <li>bóle przeciążeniowe będące wynikiem siedzącego trybu życia;</li> </ul><h3>Przeciwwskazania:</h3><ul> <li>wszelkie ostre stany zapalne;</li> <li>nieuregulowane nadciśnienie (leczone, wyrównane nadciśnienie nie jest przeciwwskazaniem); </li> <li>gorączka (powyżej 38 stopni);</li> <li>choroby zakaźne;</li> <li>nowotwory;</li> <li>zapalenia żył i tętnic;</li> <li>miażdżyca;</li> <li>schorzenia dermatologiczne skóry (owrzodzenia i stany zapalne skóry, trądzik, pęcherze, wypryski, ropień);</li> <li>krwawienia, krwotoki lub możliwość ich wystąpienia;</li> <li>wady serca;</li> <li>menstruacja;</li> <li>zaawansowana osteoporoza</li> </ul>"
+        }
+      ]
+    },
+    {
+      "id": "masaz-kobiet-w-ciazy",
+      "title": "Masaż kobiet w ciąży",
+      "category": "masaz",
+      "summary": "Masaż zmniejszający obrzęki, napięcia i bóle pleców w czasie ciąży oraz przygotowujący mięśnie do porodu.",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<h3>Cel:</h3><ul> <li>zmniejszenie obrzęków;</li> <li>zmniejszenie napięć i dolegliwości bólowych pleców i kończyn dolnych;</li> <li>poprawa krążenia krwi i limfy, obniżenie ciśnienia krwi;</li> <li>uelastycznienie skóry i tkanki podskórnej; </li> <li>zmniejszenie częstotliwości występowania skurczów mięśni;</li> <li>poprawa sylwetki ciała;</li> <li>przygotowanie mięśni używanych podczas porodu;</li> <li>zmniejszenie bólów i zawrotów głowy;</li> <li>skuteczniejsze usuwanie szkodliwych produktów przemiany materii;</li> <li>ułatwia zasypianie;</li> <li>zmniejszenie stresu;</li> </ul><p>Zachęcamy do wykonywania masażu przez męża/partnera – pomaga lepiej zrozumieć potrzeby kobiety, zbliżyć się do niej i do nienarodzonego dziecka.</p><h3>Czas trwania:</h3><ul> <li>15 - 60 minut, w zależności od części ciała</li> <li>raz w tygodniu w drugim trymestrze, dwa razy i więcej w trzecim trymestrze</li> </ul><h3>Przeciwwskazania do wykonania masażu u kobiet w ciąży:</h3><ul> <li>Pierwszy i drugi miesiąc ciąży</li> <li>Dziewiąty miesiąc ciąży</li> <li>Choroby układu sercowo-naczyniowego</li> <li>Cukrzyca ciężarnych</li> <li>Zapalenie trzustki</li> <li>Kłębuszkowe zapalenie nerek</li> <li>Odmiedniczkowe zapalenie nerek</li> <li>Ostra niewydolność nerek</li> <li>Kamica nerkowa</li> <li>Nefropatia cukrzycowa</li> <li>Wady wrodzone nerek rozwojowe</li> <li>Gestoza (zatrucie ciążowe)</li> <li>Stan przedrzucawkowy</li> <li>Rzucawka</li> <li>Niedokrwistość</li> <li>Skaza krwotoczna naczyniowa</li> <li>Skaza krwotoczna osoczowa</li> <li>Skaza krwotoczna pochodzenia płytkowego</li> <li>Białaczka</li> <li>Nadczynność i niedoczynność gruczołu tarczowego</li> <li>Nadczynność i niedoczynność gruczołów przytarczycznych</li> <li>Nieprawidłowy przebieg ciąży - dysfunkcja narządów moczowo-płciowych</li> <li>Nieprawidłowy przebieg ciąży - zaburzenia rozwoju płodu </li> <li>Choroby zakaźne</li> <li>Gorączka</li> <li>Wymioty</li> <li>Bóle niewiadomego pochodzenia</li> <li>Wysokie ciśnienie krwi</li> <li>Poranne mdłości</li> <li>Ból brzucha</li> <li>Biegunka</li> </ul><h3>Obszary, które nie powinny być masowane:</h3><ul> <li>Skóra objęta wysypką</li> <li>Otwarte rany, siniaki</li> <li>Żylaki</li> <li>Lokalne stany zapalne</li> </ul>"
+        }
+      ]
+    },
+    {
+      "id": "masaz-laktacyjny-piersi",
+      "title": "Masaż laktacyjny piersi",
+      "category": "masaz",
+      "summary": "Masaż dla kobiet karmiących piersią – zwiększa laktację, likwiduje obrzęki i działa relaksacyjnie.",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Masaż ten u kobiet w okresie karmienia piersią zwiększa laktację oraz likwiduje obrzęki. Kolejną zaletą masażu jest poprawa wyglądu i ujędrnienie biustu. Dodatkowo działa rozluźniająco i relaksacyjnie. Gdy kobieta nauczy się tego masażu sama może go stosować w domowym zaciszu.</p>"
+        }
+      ]
+    },
+    {
+      "id": "masaz-niemowlat",
+      "title": "Masaż niemowląt",
+      "category": "masaz",
+      "summary": "Masaż Shantala wykonywany przez terapeutę oraz nauka masażu niemowląt dla rodziców.",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<h3>W ofercie do wyboru:</h3><ol> <li><strong>WYKONANIE MASAŻU NIEMOWLĄT (SHANTALA) PRZEZ TERAPEUTĘ</strong></li> <li><strong>NAUKA RODZICÓW MASAŻU SHANTALA</strong></li> </ol><h3>Masaż Shantala polega na:</h3><ul> <li>spokojnym, kilkukrotnym powtarzaniu określonych ruchów w odpowiedniej kolejności na klatce piersiowej, brzuszku, rączkach i nóżkach dziecka; </li> <li>oraz na wykonaniu kilku prostych ćwiczeń z dzieckiem.</li> </ul><h3>Korzyści płynące z masażu niemowląt:</h3><ul> <li>poprawia trawienie;</li> <li>rozluźnia mięśnie;</li> <li>pobudza układ limfatyczny - podnosi odporność organizmu;</li> <li>stymuluje układ hormonalny;</li> <li>pozytywnie wpływa na stan skóry;</li> <li>dotlenia, polepsza krążenie;</li> <li>podnosi świadomość własnego ciała;</li> <li>wzmaga poczucie bezpieczeństwa;</li> <li>pomaga w uregulowaniu snu;</li> <li>wycisza, uspokaja;</li> <li>zmniejsza negatywne odczucia;</li> </ul><h3>Korzyści dla rodzica lub opiekuna wykonującego masaż:</h3><ul> <li>poprawia pewność siebie, wiarę w siebie, wiarę w swoje umiejętności opieki nad dzieckiem; </li> <li>uspokaja;</li> <li>łagodzi lub zapobiega poporodowej depresji u matek;</li> <li>wzmaga oraz poprawia więź z dzieckiem;</li> <li>umożliwia lepsze zrozumienie dziecka;</li> <li>pomaga w poznawaniu ciała i potrzeb dziecka.</li> </ul><h3>Wskazania:</h3><ul> <li>opóźnienie psychoruchowe;</li> <li>mózgowe porażenie dziecięce;</li> <li>wzmożone napięcie mięśniowe;</li> <li>osłabione napięcie mięśniowe;</li> <li>profilaktycznie stosowany u zdrowych dzieci.</li> </ul><h3>Przeciwwskazania:</h3><ul> <li>gorączka;</li> <li>głębokie, otwarte rany;</li> <li>astma;</li> <li>nieukończony pierwszy miesiąc życia.</li> </ul><p>Masaż najlepiej przeprowadzać co najmniej 30 minut po posiłku dziecka.</p>"
+        }
+      ]
+    },
+    {
+      "id": "terapia-manualna",
+      "title": "Terapia manualna",
+      "category": "terapia-ruchowa",
+      "summary": "Terapia manualna wg dr. Ackermanna – bezbolesna korekcja ułożenia kręgów i stawów, która zmniejsza ucisk na nerwy i ból.",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Metoda diagnozy i terapii wg dr Ackermanna jest obecnie jedną z najskuteczniejszych technik leczenia manualnego. Zmiany w kręgosłupie i tzw. przesunięcia kręgów powodują ucisk na nerwy i rdzeń kręgowy, co zaburza stan zdrowia, wyzwala silny ból i przyczynia się do powstawania wielu chorób. Istota terapii manualnej polega na bezbolesnym korygowaniu ułożenia kręgów i stawów międzykręgowych, co poprawia funkcjonowanie kręgosłupa i zmniejsza ucisk na nerwy i rdzeń kręgowy powodując ustąpienie lub zmniejszenie bólu.</p><p>Niepokojące objawy oprócz bólu kręgosłupa, które powinny Cię skłonić do wizyty u terapeuty manualnego: początkowo pojawiają się tylko zaburzenia czynnościowe. Jednak po pewnym czasie mogą one doprowadzić do poważnych schorzeń narządów. Skarżysz się na bóle głowy, ramion i barku, klatki piersiowej, bóle między żebrami itd., może masz też takie dolegliwości jak zgaga, bóle żołądka, kłopoty z woreczkiem żółciowym, wzdęcia, czy refluks? Różnorodność objawów jest duża i pacjenci są często bardzo zdziwieni, kiedy dowiadują się, że mogą być one spowodowane zakłóceniami pracy kręgosłupa.</p><p>Skutkiem skrzywień kręgosłupa są przesunięcia w płaszczyźnie czołowej albo strzałkowej, przez co na szczególny i nierównomierny nacisk narażone są pojedyncze kręgi, głównie dyski znajdujące się w chorobowo zmienionych odcinkach. Po „wklęsłej” stronie danego segmentu kręgosłupa powstaje zwiększony nacisk, prowadzący do szybkiego zwyrodnienia trzonów kręgów oraz dysku. </p><p>Aby temu zapobiec konieczna będzie wizyta u terapeuty manualnego, podczas której najpierw dysfunkcja będzie diagnozowana, po czym bezboleśnie korygowana.</p>"
+        }
+      ]
+    },
+    {
+      "id": "rehabilitacja-domowa",
+      "title": "Rehabilitacja domowa",
+      "category": "terapia-ruchowa",
+      "summary": "Specjalistyczna rehabilitacja ruchowa i masaż z dojazdem do pacjenta, dopasowane do jego potrzeb i możliwości.",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Oferujemy Państwu specjalistyczną rehabilitację ruchową z dojazdem do pacjenta. Cały program rehabilitacji zostanie dostosowany do indywidualnych potrzeb i możliwości Chorego. </p><p>Jeśli jesteś w niemocy i choroba utrudnia Ci wyjście z domu to dobrze trafiłeś. Wystarczy do nas zadzwonić i umówić się na wizytę. Terapeuta przyjedzie do Ciebie do domu i dobierze odpowiednie leczenie usprawniające lub/i masaż do konkretnej jednostki chorobowej bądź dysfunkcji. </p>"
+        }
+      ]
+    },
+    {
+      "id": "kinesiology-taping",
+      "title": "Kinesiology Taping",
+      "category": "terapia-ruchowa",
+      "summary": "Elastyczne plastry wspierające rehabilitację bez ograniczania ruchu – w ortopedii, neurologii, pediatrii i sporcie.",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Dr Kenzo Kase stworzył i rozwinął w Japonii w latach 70 XX w. metodę Kinesiotapingu nie ograniczającą ruchów, opartą na użyciu plastrów Kinesio Tex®. Kinesiotaping oddziałuje na mięśnie, powięzie, stawy, układ limfatyczny i nerwowy.</p><p>Kinesiology Taping jest to metoda wspomagająca proces rehabilitacji. Ma zastosowanie w fizjoprofilaktyce, w ortopedii i traumatologii, neurologii, reumatologii, pediatrii, ginekologii i położnictwie, medycynie sportowej i wielu innych. </p><p>Kinesiology Taping to przede wszystkim oddziaływanie sensoryczne, ale również proprioceptywne. Dzieje się tak poprzez odciążenie systemu powięziowego. Efektem aplikacji jest pofałdowanie powierzchni skóry, co powoduje zwiększenie przestrzeni pomiędzy skórą a powięzią. Umożliwia to usprawnienie mikrokrążenia krwi i limfy oraz aktywuje procesy samoleczenia.</p><h3>Zalety Kinesiology Tapingu:</h3><ul> <li>Umożliwiają zachowanie pełnego zakresu ruchu,</li> <li>Pozwalają na normalizację napięcia mięśniowego i aktywowanie mięśni uszkodzonych, </li> <li>Zmniejszają ból i nienaturalne odczucia skóry,</li> <li>Likwidują zastoje i obrzęki limfatyczne,</li> <li>Korygują niewłaściwe pozycje powierzchni stawowych,</li> <li>Wpływają na korekcję ułożenia powięzi i skóry,</li> <li>Poprawiają mikrokrążenie.</li> </ul><p>Przed zastosowaniem konkretnej techniki kinesiotapingu pacjent jest dokładnie badany celem oceny układu mięśniowo-powięziowego. Plaster jest dobrze tolerowany i rzadko wywołuje reakcje alergiczne.</p><h3>Istnieje sześć głównych technik Kinesiology Tapingu:</h3><ul> <li>Mięśniowa,</li> <li>Limfatyczna,</li> <li>Więzadłowa,</li> <li>Powięziowa oscylacyjna,</li> <li>Korekcji powięziowej,</li> <li>Funkcjonalna.</li> </ul><p>Metody te różnią się od siebie sposobem przyklejenia (pozycja wyjściowa, sposób rozciągnięcia taśmy, rozciągnięcie obszaru skóry i powięzi powierzchniowej, na który plaster jest aplikowany). W zależności od zastosowania konkretnych indywidualnie dobranych technik, możemy osiągnąć pożądany efekt.</p><h3>Kinesiology Taping stosowany jest w przypadkach:</h3><ul> <li>Wspomagania funkcji stawu,</li> <li>W przypadku bólu kręgosłupa,</li> <li>W wadach postawy,</li> <li>Uszkodzeniu obwodowego układu nerwowego, np. porażenie nerwu twarzowego. Uzyskujemy poprawę funkcji oraz wyglądu,</li> <li>Obrzęki i krwiaki pourazowe. U niemal wszystkich pacjentów aplikacje redukują ból i obrzęk, </li> <li>W celu drenażu limfatycznego,</li> <li>Wspomaganie przeciwbólowe i przeciwobrzękowe w leczeniu po zabiegach chirurgicznych jamy brzusznej,</li> <li>Blizny pooperacyjne (po minimum 4-6 tygodniach od zabiegu),</li> <li>Wspomaganie przeciwobrzękowe u kobiet po mastektomii,</li> <li>W dolegliwościach bólowych kręgosłupa lędźwiowo-krzyżowego u kobiet w czasie ciąży, </li> <li>W przypadku napięć mięśniowo-powięziowych,</li> <li>W entezopatiach (np. łokieć tenisisty, łokieć golfisty, ostroga piętowa).</li> </ul><p>Istnieje wiele form skutecznej terapii w rehabilitacji. Prawidłowo zastosowana metoda Kinesiology Taping działa przez 24 godziny na dobę, a więc nie tylko podczas sesji terapeutycznej. Dzięki temu wspomaga długotrwały proces rehabilitacji. Efekt poprawy zauważalny jest bezpośrednio po aplikacji i utrzymuje się po jej usunięciu. </p><p>Kinesiology Taping jako metoda wspomagająca terapię tkanek miękkich i normalizująca napięcia systemu mięśniowo-powięziowego, jest znakomitym narzędziem w rękach fizjoterapeutów poprawiającym jakość życia i zdrowie pacjentów.</p>"
+        }
+      ]
+    },
+    {
+      "id": "fala-uderzeniowa",
+      "title": "Fala uderzeniowa",
+      "category": "fizykoterapia",
+      "summary": "Nieinwazyjna terapia m.in. ostrogi piętowej, łokcia tenisisty i zwapnień – gdy klasyczna fizykoterapia nie przynosi efektów.",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Fizykoterapia nie przyniosła rezultatu? Nadal odczuwasz ból? <strong>Spróbuj zabiegu falą uderzeniową i wygraj z bólem</strong>. Metoda ta jest stosowana przy wielu jednostkach chorobowych, w których wyczerpały się klasyczne metody leczenia fizykoterapeutycznego. </p><h3>Zalety:</h3><ul> <li>metoda nieinwazyjna,</li> <li>wystarczy kilka zabiegów,</li> <li>niskie koszty leczenia,</li> <li>szybki i skuteczny efekt.</li> </ul><p>Terapia falą uderzeniową stosowana jest w wielu dziedzinach medycyny: chirurgii, ortopedii, medycynie sportowej, reumatologii, dermatologii czy medycynie estetycznej. </p><h3>Oddziaływanie biologiczne fali uderzeniowej</h3><p>Terapia falą uderzeniową wykazuje działanie przeciwbólowe, ma wpływ na metabolizm komórkowy, poprawia przepływ krwi w miejscu objętym leczeniem oraz stymuluje regenerację tkanek miękkich. Efekt przeciwbólowy uzyskuje się poprzez zwiększenie przepływu krwi, dzięki czemu dochodzi do zmniejszenia odczynu zapalnego.</p><p>Terapia jest wykorzystywana w leczeniu trudno gojących się złamań i stawów rzekomych. Falę stosuje się także u pacjentów z entezopatiami (np.: ostroga piętowa), służy również do kruszenia zwapnień w tkankach miękkich. Natomiast najnowsze wykorzystanie terapii uderzeniowej to walka z miejscową otyłością i cellulitem.</p><h3>Na czym polega zabieg falą uderzeniową?</h3><p>Aplikacja fali uderzeniowej przebiega w podobny sposób do zabiegu przy pomocy ultradźwięków. Na okolicę zabiegową nakładany jest żel, następnie okrężnymi ruchami przemieszcza się aplikator po powierzchni skóry. Następnym etapem jest dokładne określenie miejsca poddanego zabiegowi. Określa się go najczęściej przy pomocy diagnostyki obrazowej (RTG, TK, MRI, USG), która pozwala na precyzyjne skierowanie fali uderzeniowej na obszar objęty procesem patologicznym. Innym sposobem jest diagnostyka palpacyjna, choć należy pamiętać, że nie zawsze miejsce bolesne jest odzwierciedleniem źródła bólu. Aparatem można działać na dużych powierzchniach lub na punkty bolesne. Dokładna dawka i czas zabiegu dobierany jest indywidualnie do schorzenia pacjenta.</p><h3>Wskazania do zabiegu falą uderzeniową:</h3><ul> <li>ostroga piętowa,</li> <li>zapalenie powięzi podeszwowej stopy,</li> <li>ból ścięgna Achillesa, </li> <li>ból ścięgien rzepki (kolano skoczka),</li> <li>ból przyczepów ścięgna udowego,</li> <li>zespół tarcia proksymalnego pasma biodrowo-piszczelowego,</li> <li>zapalenie przyczepu ścięgna do krętarza,</li> <li>bóle stawów barkowych ze zwapnieniami lub bez,</li> <li>wapniejące zapalenie ścięgien stawu barkowego,</li> <li>entezopatia nadkłykcia bocznego i przyśrodkowego (łokieć tenisisty i łokieć golfisty), </li> <li>wyrośla kostne w drobnych stawach dłoni w przypadku choroby zwyrodnieniowej stawów pierwszego stopnia,</li> <li>bolesne punkty spustowe,</li> <li>trudno gojące się rany.</li> </ul><h3>Przeciwwskazania do stosowania fali uderzeniowej:</h3><ul> <li>zaburzenia krzepnięcia krwi (hemofilia),</li> <li>stosowanie leków przeciwzakrzepowych,</li> <li>zakrzepica,</li> <li>choroba nowotworowa,</li> <li>ciąża,</li> <li>polineuropatia w cukrzycy,</li> <li>ostre stany zapalne,</li> <li>dzieci w okresie wzrostu,</li> <li>terapia kortyzonowa do 6 tygodni przed pierwszą terapią.</li> </ul><p>Terapia falą uderzeniową jest dla większości pacjentów bezbolesna i nie wymaga znieczulenia oraz stosowania środków farmakologicznych. Często jednak przed zabiegiem wykonywane jest schładzanie parami ciekłego azotu – krioterapia. </p><p>Punkty spustowe<br> Za mięśniowo-powięziowe punkty spustowe bólu przyjmuje się nadpobudliwe ogniska w mięśniach i powięzi związane z napiętymi pęczkami mięśniowymi. Punkty spustowe wykrywa się palpacyjnie, a ich uciśnięcie powoduje miejscowy skurcz i ból rzutowany dystalnie względem miejsca uciśnięcia. Działanie przeciwbólowe na punkty spustowe jest niezwykle ważne ze względu na to, że bolesne punkty upośledzają prawidłowe funkcjonowanie układu ruchu. Dzięki szybkiej i skutecznej terapii, można uniknąć ograniczeń w elastyczności tkanek i przeciążeń mechanicznych.</p><p>Entezopatie<br> Przyczyną bólu przy entezopatii są zbyt naprężone mięśnie w miejscu ich przyczepu do kości. Pojedyncze włókna ścięgna odrywają się od objętego procesem patologicznym miejsca (np. pozbawionej okostnej kości). Taka sytuacja kliniczna prowadzi do wytworzenia wyrośli kostnych tzw. entezofitów, które osłabiają układ kostno-mięśniowy i mogą być przyczyną patologicznych zerwań połączenia ścięgnisto-kostnego. Do tego rodzaju schorzeń zaliczamy: tzw. kolano skoczka, zapalenie rozcięgna podeszwowego, ostrogi piętowe. </p><p>Bóle okolicy stawów<br> Najczęstszą przyczyną bólu w stawie jest stan zapalny któregoś z elementów stawu lub samo zwyrodnienie stawu. Czasem dyskomfort może pojawiać się tylko przy niektórych ruchach, a pierwsze objawy często są niezauważane w porę przez co przybierają na sile i przechodzą w stan przewlekły (np.: zapalenie kaletki krętarzowej). Jedną z najczęściej występujących przypadłości w kończynie górnej jest zespół bolesnego barku. Ze względu na sposób powstawania wyróżnia się następujące jego postacie:</p><ul><li>przerwanie pierścienia mięśni rotatorów,</li><li>odkładanie złogów wapniowych w ścięgnach mięśni odpowiedzialnych za ruch w stawie barkowym,</li> <li>zapalenie kaletki podbarkowej (struktura odpowiadająca za zmniejszenie tarcia), </li> <li>zapalenie pochewki maziowej,</li> <li>przerwanie ścięgna,</li> <li>bark zamrożony.</li> </ul><p>Medycyna sportowa<br> Uprawianie sportu wiąże się często z ryzykiem urazów, przeciążeń, mikrouszkodzeń, które często prowadzą do powstania rozległego procesu patologicznego. Dlatego tak ważna jest profilaktyka przed i właściwa rehabilitacja gdy już dojdzie do urazu. Do częstych dolegliwości należą zespoły bólowe takie jak „łokieć tenisisty”, „łokieć golfisty”, „kolano skoczka”, jak i bóle w okolicy ścięgna Achillesa. I tu fala uderzeniowa jest najlepszą metodą leczenia.</p><p>Leczenie złamań<br> Kolejną zaletą fali uderzeniowej jest jej wpływ na przyspieszenie zrostu kostnego. Powoduje również szybszy remodeling kości. Dla uzyskania efektów wystarczy już jedna sesja terapeutyczna.</p><p>Zabiegi upiększające<br> Zabieg fali uderzeniowej stosowany jest również w kosmetologii i medycynie estetycznej do walki z cellulitem i otyłością. Fala mechaniczna podobnie jak intensywny masaż znacznie poprawia mikrokrążenie i drenaż żylno-limfatyczny w obrębie skóry i tkanki podskórnej. Powoduje zwiększenie przepuszczalności błony komórkowej adipocytów, ułatwiając uwalnianie zawartych w nich substancji. Podstawową zasadą stosowania zabiegów fizykalnych w terapii cellulitu jest systematyczność w ich przeprowadzaniu. Optymalne efekty osiąga się stosując kompleksową fizykoterapię (falę uderzeniową dobrze łączyć ze stymulacją mięśniową tzw. lipolizą, ultradźwiękami, masażem modelującym lub bańką chińską). Widoczne efekty terapii można obserwować po wykonaniu 10-15 zabiegów (zależnie od stopnia zaawansowania cellulitu).</p><p>Zapraszamy&nbsp;&nbsp;&nbsp;&nbsp; <img alt=\"Zapraszamy\" src=\"/assets/img/smile.jpg\" width=\"27\" height=\"31\"></p>"
+        },
+        {
+          "type": "image",
+          "src": "/assets/img/impactis-m-aparat-do-terapii-fala-uderzeniowa-1.jpg",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/assets/img/impactis-m-aparat-do-terapii-fala-uderzeniowa-2.jpg",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/assets/img/impactis-m-aparat-do-terapii-fala-uderzeniowa-3.jpg",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "/assets/img/impactis-m-aparat-do-terapii-fala-uderzeniowa-4.jpg",
+          "alt": ""
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "id": "_AAHQuOH18E"
+        },
+        {
+          "type": "video",
+          "provider": "youtube",
+          "id": "SYP2BxlSyqc"
+        },
+        {
+          "type": "html",
+          "html": "<em>YouTube / fizjotechnologia</em>"
+        }
+      ]
+    },
+    {
+      "id": "gimnastyka-mozgu-metoda-dennisona",
+      "title": "Gimnastyka mózgu – metoda Dennisona",
+      "category": "terapia-ruchowa",
+      "summary": "Kinezjologia edukacyjna dla dzieci – ćwiczenia wspierające naukę i koncentrację oraz pokonywanie trudności takich jak dysleksja.",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<h3> Jeśli chcesz, by nauka była dla twojego dziecka przyjemną zabawą, by szybciej, łatwiej i bezstresowo przyswajało nową wiedzę to dobrze trafiłeś! </h3><h3>O metodzie:</h3><ul> <li>Gimnastyka mózgu pozwala na poprawę zdolności organizacyjnych, umiejętności matematycznych, twórczego pisania i mówienia.</li> <li>Przezwycięża trudności związane z dysleksją, dysgrafią i dysortografią.</li> <li>Ćwiczenia te powodują natychmiastową i długotrwałą integrację umysłu z ciałem - poprzez budowanie powiązań nerwowych w obrębie mózgu i powiązań między systemem odruchów i mięśni – powiązań, które mogły być zatrzymane na wczesnym etapie rozwoju. </li> <li>Sprawna wymiana informacji między obiema półkulami, dzięki czemu człowiek może uczyć się nowych umiejętności i przyswajać nowe informacje.</li> <li>Dzięki metodzie Dennisona uczenie się przebiega szybciej, łatwiej i bezstresowo. </li> <li>Metoda ta to zestaw specjalnie dobranych ćwiczeń, na które składają się elementy Treningu Wzroku, Kinezjologii Stosowanej, elementy akupresury, procesów emocjonalnych i specyficznych działań ruchowych.</li> </ul><h3>Wyniki badań naukowych:</h3><p>Kinezjologia edukacyjna (Gimnastyka Mózgu) bazuje na gruntownych badaniach klinicznych przeprowadzonych przez dr Paula Dennisona oraz jego żonę Gail Dennison. Badania te były przeprowadzone w wielu krajach gdy dr Dennison zajmował się jako terapeuta przyczynami i usuwaniem trudności w uczeniu się.</p><p>W badaniach tych dowiedziono, że Gimnastyka Mózgu pobudza określone części mózgu i mechanizmy integracji myśli i ruchu, dzięki czemu nowy sposób uczenia się staje się bardziej naturalny, bystry i spontaniczny oraz sprzyja lepszemu zapamiętywaniu. </p><h3>Ćwiczenia zastosowane w tej metodzie bazują na:</h3><ol> <li>Przekraczaniu linii środka (tworzonej przez lewą i prawą stronę ciała). Sprzyjają integracji połączeń prawej i lewej półkuli mózgu oraz całościowego odbioru materiału na poziomie analizy i uogólnień.</li> <li>Ćwiczenia rozciągające mięśnie ciała. Gdy mięśnie są rozciągnięte i mają właściwą długość przekazują do mózgu sygnał informujący, że człowiek jest rozluźniony, spokojny i gotowy do pracy poznawczej.</li> <li>Ćwiczenia energetyzujące ciało – zapewniające niezbędną prędkość i intensywność przewodzenia procesów nerwowych pomiędzy komórkami nerwowymi w mózgu.</li> <li>Ćwiczenia pogłębiające – ćwiczenia wyciszają, chronią przed stresem, wpływają na emocjonalno-limbiczny układ mózgu. Ćwiczenia stabilizują procesy nerwowe organizmu, co sprzyja osiągnięciom w nauce.</li> </ol><h3>Dlaczego dzieci potrzebują Gimnastyki Mózgu?</h3><p>Naturalny rozwój dziecka 5-7 letniego zostaje zaburzony przez naukę podczas siedzenia w szkolnej ławce. Wiąże się to z tym, że kształcenie wymaga od dziecka niezwykłej pracy umysłowej przy minimalnym wykorzystaniu ruchu, rzadko zaś łączy się z łatwym i radosnym uczeniem się. Na równi z silną kontrolą u dziecka wzrasta lęk i strach, że nie poradzi sobie z nauką, co z kolei hamuje rozwój jego myśli, twórczości i spontaniczności. Fakt ten stanowi ogromny czynnik stresujący dla organizmu.</p><h3>Zmiany w mózgu spowodowane przez stres:</h3><p>W warunkach stresu włączają się naturalne pierwotne odruchy np. odruch obronny powodujący spięcie całego ciała. Aktywizuje to tylne obszary mózgu, które włączają mechanizmy przetrwania i uniemożliwiają przejście informacji do przednich obszarów mózgu i ich przetworzenie. Co w konsekwencji powoduje zawężenie pola uwagi, ograniczenie czynności poznawczych, dziecko nie może się skupić i opanować poznawanego materiału. Zostają także pociągnięte inne odruchy obronne tj. asymetryczne i symetryczne odruchy toniczne szyi, które hamują funkcjonowanie nawyków słuchania, pracę pamięci długoterminowej i mowę.</p><h3>Ćwiczenia Gimnastyki Mózgu oddziałują na trzy wymiary:</h3><p>Wymiar lateralności lewa-prawa strona:<br> - myślenie, przetwarzanie, komunikacja </p><p>Wymiar ześrodkowania góra-dół:<br> - czucie, stabilność, organizacja </p><p>Wymiar skupienia przód-tył:<br> - czucie, uczestnictwo, rozumienie </p><p>Gdy Ześrodkowanie jest zrównoważone ze Skupieniem i Lateralnością czujemy się bardziej zakotwiczeni, ożywieni przez uczucia, zorganizowani do skutecznego działania i bazujemy na poczuciu własnej wartości.</p><p>Jeśli pragniesz, by twoje dziecko chętnie się uczyło, osiągało lepsze wyniki, bez zbędnego stresu poniżej przedstawiamy szczegóły i kontakt do zapisu:</p><p>Grupy dobierane wiekowo:<br> Grupa I (przedszkolna): 4-6 lat<br> Grupa II (wczesnoszkolna): 6-10 lat<br> Grupa III (szkolna): 11-15 lat </p><p>Liczba dzieci: 6 osób w grupie</p><p>Miesięczny koszt zajęć 300 zł.<br> Zajęcia będą odbywały się 1 raz w tygodniu.<br> Pierwsze zajęcia gratis – zachęcamy do wypróbowania </p><p>Zapisy prowadzone są telefonicznie, bądź u nas w siedzibie firmy.<br> Centrum Medyczne FizjoMedica <br> ul. Wierzbicka 90<br> 26-600 Radom<br> Tel: 511997051 lub<br> +48 389 31 75 </p>"
+        },
+        {
+          "type": "image",
+          "src": "/assets/img/gimnastykamozgu.jpg",
+          "alt": "gimnastyka mózgu"
+        }
+      ]
+    }
+  ]
+}

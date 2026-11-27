@@ -1,0 +1,24 @@
+{
+  "title": "Zabiegi upiększające",
+  "lead": "Zabiegi na twarz i ciało oraz masaże relaksacyjne w naszym SPA wykonują fizjoterapeuci – z wiedzą o anatomii i pracy z tkankami miękkimi.",
+  "cards": [
+    {
+      "href": "/twarz/",
+      "title": "Twarz",
+      "description": "Oxybrazja wodno-tlenowa, zabieg AgeWell, termolifting TR-Beauty, masaż Kobido i Korugi.",
+      "image": "/assets/img/spa/spa01.jpg"
+    },
+    {
+      "href": "/masaze-relaksacyjne/",
+      "title": "Masaże relaksacyjne",
+      "description": "Masaż relaksacyjny i balijski, rytuał gorącymi kamieniami, Lekkie nogi i Maternity.",
+      "image": "/assets/img/spa/spa02.jpg"
+    },
+    {
+      "href": "/modelowanie-sylwetki/",
+      "title": "Modelowanie sylwetki",
+      "description": "Masaż bańką chińską, masaż sportowy, fala uderzeniowa na cellulit i TR-Therapy Beauty.",
+      "image": "/assets/img/spa/spa03.jpg"
+    }
+  ]
+}

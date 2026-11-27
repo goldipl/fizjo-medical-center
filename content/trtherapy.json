@@ -1,0 +1,62 @@
+{
+  "title": "TR-Therapy",
+  "blocks": [
+    {
+      "type": "html",
+      "html": "<h3>PODSTAWA MEDYCZNA</h3><p>BTL-6000 TR-Therapy przenosi fale o częstotliwości radiowej przez tkanki, tworząc ich selektywne przegrzanie. Efekty terapii w postaci natychmiastowej ulgi w bólu, rozluźnienia mięśniowego, zmniejszenia obrzęków oraz przyspieszenia regeneracji tkanek zostały potwierdzone naukowo.</p><h3>ROZLUŹNIENIE MIĘŚNI</h3><p>Precyzyjne działanie Terapii Radiofalowej Ukierunkowanej na hipertoniczne włókna mięśniowe wywołuje ich natychmiastowe rozluźnienie. Efekt miorelaksacji opiera się przede wszystkim na rozszerzeniu naczyń krwionośnych, które następuje już w trakcie zabiegu i jest odpowiedzialne za większe zaopatrzenie tkanek w substancje odżywcze.</p><h3>REGENERACJA TKANEK</h3><p>Poprawa miejscowego metabolizmu tkankowego jest naturalnym i istotnym rezultatem Terapii Radiofalowej Ukierunkowanej. Prowadzi ona do przyspieszonej regeneracji tkanek miękkich i szybszego usuwania produktów przemiany materii.</p><h3>REDUKCJA OBRZĘKÓW</h3><p>Ściany tętniczek są powiększone, a prekapilary rozluźnione, dzięki czemu miejscowe ukrwienie jest zwiększone. Prowadzi to do poprawy krążenia limfy, a następnie redukcji obrzęku.</p><h3>ULGA W BÓLU</h3><p>Głównym efektem Terapii Radiofalowej Ukierunkowanej jest działanie przeciwbólowe wynikające z rozluźnienia mięśniowego, redukcji obrzęku oraz regeneracji tkanek.</p>"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/trtherapy/btl-mechanizm-dzialania.jpg",
+      "alt": ""
+    },
+    {
+      "type": "html",
+      "html": "<h3>PODSTAWOWE WŁAŚCIWOŚCI</h3><ul> <li>Selektywny wpływ na tkanki dzięki zastosowaniu 2 trybów pracy: pojemnościowego i rezystywnego </li><li>Możliwość wykonywania aplikacji statycznej </li><li>Moc do 320 W </li><li>Ergonomiczne aplikatory z wbudowaną audiowizualną kontrolą kontaktu </li><li>Dynamiczna Kontrola Impedancji™ </li><li>Terapia ciągła i impulsowa </li><li>Kolorowy ekran dotykowy </li><li>Protokoły \"ULUBIONE\" </li><li>Nawigacyjny atlas anatomiczny </li><li>Baza danych pacjentów </li><li>Gotowe programy i encyklopedia terapeutyczna </li></ul><h3>ZAAWANSOWANA TECHNOLOGIA APLIKATORA</h3>"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/trtherapy/btl-aplikator.jpg",
+      "alt": ""
+    },
+    {
+      "type": "html",
+      "html": "<h3>NAJCZĘSTSZE ZALECENIA</h3><ul> <li>Ból odcinka kręgosłupa </li><li>Zespół ciasnoty podbarkowej </li><li>Bark zamrożony </li><li>Ból odcinka lędźwiowo-krzyżowego </li><li>Regeneracja mięśnia trójgłowego </li><li>Rozluźnienie mięśnia </li><li>Ból kości stępu (metatarsalgia) </li><li>Ból mięśni </li></ul>"
+    },
+    {
+      "type": "video",
+      "provider": "facebook",
+      "src": "https://www.facebook.com/plugins/video.php?height=314&href=https%3A%2F%2Fwww.facebook.com%2Fbtlfizjoterapia%2Fvideos%2F1230377917027822%2F&show_text=false&width=560&t=0"
+    },
+    {
+      "type": "html",
+      "html": "<h3>WIĘCEJ INFORMACJI O TR-Therapy</h3>"
+    },
+    {
+      "type": "gallery",
+      "caption": "TR-Therapy",
+      "images": [
+        {
+          "src": "/assets/img/trtherapy/trtherapy01.jpg",
+          "alt": "TR-Therapy"
+        },
+        {
+          "src": "/assets/img/trtherapy/trtherapy02.jpg",
+          "alt": "TR-Therapy"
+        },
+        {
+          "src": "/assets/img/trtherapy/trtherapy03.jpg",
+          "alt": "TR-Therapy"
+        },
+        {
+          "src": "/assets/img/trtherapy/trtherapy04.jpg",
+          "alt": "TR-Therapy"
+        }
+      ]
+    },
+    {
+      "type": "html",
+      "html": "<div> <em>Źródło: <a href=\"https://www.btlnet.pl/produkty-fizjoterapia-tr-therapy?fbclid=IwAR2eBBdtTzvysFlxVFDTpCXIdcbnNSq1gNzQ1K2JGImERlDNqNWV4CwL_b0\" target=\"_blank\" rel=\"noopener noreferrer\">BTL</a></em> </div>"
+    }
+  ]
+}

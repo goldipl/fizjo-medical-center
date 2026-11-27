@@ -1,0 +1,118 @@
+{
+  "index": {
+    "title": "Centrum Medyczne FizjoMedica Radom – fizjoterapia i rehabilitacja",
+    "description": "Fizjoterapia i rehabilitacja dzieci i dorosłych w Radomiu: terapia manualna, fala uderzeniowa, masaż. NFZ, LUX MED i prywatnie. Bezpłatna konsultacja."
+  },
+  "oferta": {
+    "title": "Oferta – fizjoterapia, fizykoterapia i masaż",
+    "description": "Zabiegi w FizjoMedica Radom: kinezyterapia, terapia manualna i czaszkowo-krzyżowa, fizykoterapia, fala uderzeniowa, masaż leczniczy i rehabilitacja domowa."
+  },
+  "cennik": {
+    "title": "Cennik zabiegów fizjoterapii i rehabilitacji",
+    "description": "Cennik FizjoMedica Radom: fizykoterapia, kinezyterapia, masaż, terapia manualna, uroginekologia i pediatria. Konsultacja dla dorosłych – bezpłatnie."
+  },
+  "falauderzeniowa": {
+    "title": "Fala uderzeniowa w Radomiu – leczenie bólu",
+    "description": "Fala uderzeniowa w FizjoMedica Radom: ostroga piętowa, łokieć tenisisty, zwapnienia w barku, entezopatie. Metoda nieinwazyjna – wystarczy kilka zabiegów."
+  },
+  "trtherapy": {
+    "title": "TR-Therapy (Tecar) – terapia radiofalowa",
+    "description": "TR-Therapy BTL-6000 w FizjoMedica Radom: terapia radiofalowa ukierunkowana – ulga w bólu, rozluźnienie mięśni, mniejszy obrzęk i szybsza regeneracja tkanek."
+  },
+  "zabiegi-upiekszajace": {
+    "title": "Zabiegi upiększające i masaże relaksacyjne",
+    "description": "Zabiegi na twarz, masaże relaksacyjne i modelowanie sylwetki w Centrum Medycznym FizjoMedica w Radomiu – wykonywane przez fizjoterapeutów."
+  },
+  "twarz": {
+    "title": "Zabiegi na twarz – oxybrazja, Kobido, TR-Beauty",
+    "description": "Zabiegi na twarz w Radomiu: oxybrazja wodno-tlenowa OXY-O2, zabieg AgeWell, termolifting TR-Beauty, masaż Kobido i Korugi. Sprawdź opisy i ceny."
+  },
+  "masaze-relaksacyjne": {
+    "title": "Masaże relaksacyjne – balijski, gorące kamienie",
+    "description": "Masaże relaksacyjne w Radomiu: masaż ciała, masaż balijski, rytuał gorącymi kamieniami, Lekkie nogi i Maternity dla kobiet w ciąży. Sprawdź opisy i ceny."
+  },
+  "modelowanie-sylwetki": {
+    "title": "Modelowanie sylwetki – bańka chińska, cellulit",
+    "description": "Modelowanie sylwetki w Radomiu: masaż bańką chińską, masaż sportowy, fala uderzeniowa na cellulit i TR-Therapy Beauty. Sprawdź opisy i ceny zabiegów."
+  },
+  "zdjecia": {
+    "title": "Galeria – wnętrza Centrum Medycznego",
+    "description": "Zobacz wnętrza Centrum Medycznego FizjoMedica w Radomiu: recepcję, salę kinezyterapii, gabinety fizykoterapii, hydroterapię oraz gabinety masażu i SPA."
+  },
+  "zespol": {
+    "title": "Zespół – fizjoterapeuci i lekarze",
+    "description": "Poznaj zespół FizjoMedica Radom: magistrów fizjoterapii, lekarza rehabilitacji i ortopedę. Specjaliści, którzy stale podnoszą kwalifikacje na kursach."
+  },
+  "kontakt": {
+    "title": "Kontakt i dojazd – ul. Wierzbicka 90, Radom",
+    "description": "Centrum Medyczne FizjoMedica, ul. Wierzbicka 90, 26-600 Radom. Tel. 511 997 051, czynne pon–pt 7:00–18:00. Duży parking i przystanki autobusowe obok."
+  },
+  "dla-pacjenta": {
+    "title": "Informacje dla pacjenta – NFZ, LUX MED, wizyty",
+    "description": "Jak umówić wizytę w FizjoMedica Radom i jak się przygotować. Wizyty NFZ, LUX MED i prywatne, rehabilitacja domowa, dokumentacja medyczna i pytania."
+  },
+  "polityka-prywatnosci": {
+    "title": "Polityka prywatności",
+    "description": "Polityka prywatności strony Centrum Medycznego FizjoMedica w Radomiu: administrator danych, cele przetwarzania, pliki cookies i Twoje prawa."
+  },
+  "iga-augustyniak-drewin": {
+    "title": "Iga Augustyniak-Drewin – mgr fizjoterapii",
+    "description": "mgr Iga Augustyniak-Drewin – fizjoterapia dziecięca, terapia czaszkowo-krzyżowa, terapia neurotaktylna MNRI®. Od 2012 roku współprowadzi Centrum FizjoMedica."
+  },
+  "marcin-drewin": {
+    "title": "Marcin Drewin – mgr fizjoterapii",
+    "description": "mgr Marcin Drewin – szef zakładu rehabilitacji FizjoMedica Radom. Rehabilitacja ortopedyczna i pourazowa, terapia manualna wg dr. Ackermanna."
+  },
+  "kinga-towarek": {
+    "title": "Kinga Towarek – rejestratorka medyczna",
+    "description": "Kinga Towarek – rejestratorka medyczna Centrum Medycznego FizjoMedica w Radomiu. Pomoc w rejestracji i informacje o usługach świadczonych w placówce."
+  },
+  "magdalena-starzynska": {
+    "title": "Magdalena Starzyńska – rejestratorka medyczna",
+    "description": "Magdalena Starzyńska – rejestratorka medyczna Centrum Medycznego FizjoMedica w Radomiu. Umawianie wizyt, informacje i koordynacja dokumentacji medycznej."
+  },
+  "natalia-kowalik": {
+    "title": "Natalia Kowalik – mgr fizjoterapii",
+    "description": "mgr Natalia Kowalik – fizjoterapia wad postawy i skoliozy u dzieci, terapia bólów kręgosłupa u dorosłych. Absolwentka Społecznej Akademii Nauk w Warszawie."
+  },
+  "urszula-kopyt": {
+    "title": "Urszula Kopyt – mgr fizjoterapii",
+    "description": "mgr Urszula Kopyt – kierownik fizjoterapii FizjoMedica Radom. Konsultacje fizjoterapeutyczne, terapia obrzęków, zabiegi na twarz i ciało, masaże."
+  },
+  "paulina-lis": {
+    "title": "Paulina Lis – mgr fizjoterapii",
+    "description": "mgr Paulina Lis – rehabilitacja dzieci z wadami postawy i skoliozą, Gimnastyka Mózgu metodą Dennisona, rehabilitacja domowa. FizjoMedica Radom."
+  },
+  "patrycja-szczodra": {
+    "title": "Patrycja Szczodra – mgr fizjoterapii",
+    "description": "mgr Patrycja Szczodra – terapia powięziowa, gimnastyka korekcyjna dla dzieci, bóle głowy i karku, masaż leczniczy. Centrum Medyczne FizjoMedica Radom."
+  },
+  "dawid-piwonski": {
+    "title": "Dawid Piwoński – mgr fizjoterapii",
+    "description": "mgr Dawid Piwoński – rehabilitacja ortopedyczna, indywidualnie dobrane ćwiczenia i masaż leczniczy. Absolwent Mazowieckiej Akademii Medycznej w Warszawie."
+  },
+  "tomasz-kwarciany": {
+    "title": "Tomasz Kwarciany – mgr fizjoterapii",
+    "description": "mgr Tomasz Kwarciany – rehabilitacja ortopedyczna, techniki przeciwbólowe, fala uderzeniowa i TR-Therapy. Absolwent Uniwersytetu Medycznego w Białymstoku."
+  },
+  "paulina-stawczyk": {
+    "title": "Paulina Stawczyk – mgr fizjoterapii",
+    "description": "mgr Paulina Stawczyk – uroginekologia, fizjoterapia kobiet w ciąży i połogu, staw skroniowo-żuchwowy i bruksizm. Centrum Medyczne FizjoMedica Radom."
+  },
+  "wojciech-cichawa": {
+    "title": "Wojciech Cichawa – mgr fizjoterapii",
+    "description": "mgr Wojciech Cichawa – terapia manualna, rehabilitacja pourazowa i domowa, drenaż limfatyczny. Absolwent Uniwersytetu Medycznego w Łodzi."
+  },
+  "karolina-koneczna": {
+    "title": "Karolina Koneczna – mgr fizjoterapii",
+    "description": "mgr Karolina Koneczna – terapia powięziowa, rehabilitacja geriatryczna, masaże i zabiegi na ciało. Absolwentka Akademii Wychowania Fizycznego w Krakowie."
+  },
+  "joanna-zuchowska": {
+    "title": "Joanna Żuchowska – mgr fizjoterapii",
+    "description": "mgr Joanna Żuchowska – rehabilitacja dzieci z wadami postawy, Gimnastyka Mózgu metodą Dennisona, ćwiczenia dla kobiet w ciąży. FizjoMedica Radom."
+  },
+  "monika-grzybowska": {
+    "title": "Monika Grzybowska – mgr fizjoterapii",
+    "description": "mgr Monika Grzybowska – rehabilitacja domowa pacjentów neurologicznych i ortopedycznych, metoda PNF, dobór sprzętu ortopedycznego. FizjoMedica Radom."
+  }
+}

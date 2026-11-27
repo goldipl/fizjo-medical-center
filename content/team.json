@@ -1,0 +1,280 @@
+{
+  "physicians": [
+    {
+      "name": "Dr Irena Ogonowska-Chamara",
+      "role": "lek. rehabilitacji dzieci i dorosłych"
+    },
+    {
+      "name": "Dr Wiesław Górlicki",
+      "role": "lek. med. Spec. chirurg ortopeda, traumatolog"
+    }
+  ],
+  "team": [
+    {
+      "slug": "iga-augustyniak-drewin",
+      "name": "Iga Augustyniak-Drewin",
+      "role": "Mgr fizjoterapii",
+      "photo": "/assets/img/doctors_img/Iga.jpg",
+      "tags": [
+        "Fizjoterapia dziecięca",
+        "Terapia czaszkowo-krzyżowa",
+        "Terapia neurotaktylna MNRI®"
+      ],
+      "heading": "Iga Augustyniak-Drewin - Mgr fizjoterapii",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p> Absolwentka Uniwersytetu Medycznego w Lublinie na kierunku fizjoterapia. Od 2012 roku wraz z mężem dba, by w Centrum Medycznym Fizjomedica usługi świadczone były na najwyższym poziomie. </p><p>Specjalizuje się w fizjoterapii dziecięcej.</p><ul> <li>Diagnozowanie i terapia wad postawy u dzieci takich jak: skolioza, wady stóp i kolan, wady klatki piersiowej, inne asymetrie w postawie ciała.</li> <li>Badanie rozwoju niemowląt 0-12 miesięcy – ocena rozwoju motorycznego i neurorozwojowego.</li> <li>Terapia niemowląt przy obniżonym oraz wzmożonym napięciu mięśniowym, asymetrii ułożeniowej, odpowiednia pielęgnacja, noszenie itp.</li> <li>Nauka rodziców masażu niemowląt.</li> <li>MNRI® Terapia Neurotaktylna wg S. Masgutowej – metoda stosowana przy trudnościach pojawiających się od okresu okołoporodowego, przy opóźnionym rozwoju psychomotorycznym, w autyzmie dziecięcym, ADHD, MPD, lękach, trudnościach z agresją, zaburzeniach mowy i innych.</li> <li>Terapia czaszkowo-krzyżowa – praca z płynem mózgowo-rdzeniowym w celu wprowadzenia organizmu w stan samoregeneracji i homeostazy; metoda odpowiednia również dla dorosłych.</li> </ul><p>Mgr Iga Augustyniak-Drewin ukończyła liczne kursy doszkalające.</p><p>Ukończone kursy:</p><ul> <li>Rehabilitacja w zaburzeniach rozwojowych niemowląt 0-12 miesięcy.</li> <li>MNRI® Terapia Neurotaktylna wg S. Masgutowej – poziom 1.</li> <li>MNRI® Terapia Neurotaktylna wg S. Masgutowej – poziom 2: integracja motoryki pierwotnej i odruchów.</li> <li>MNRI® Integracja Odruchów Dynamicznych i Posturalnych.</li> <li>Noworodek i niemowlę – fakty i mity oczami osteopaty, moduł I i II.</li> <li>Sztuka prowadzenia aktywnej szkoły rodzenia.</li> <li>Masaż niemowląt.</li> <li>Masaż kobiet w ciąży.</li> <li>PNF 1, PNF 2.</li> <li>Terapia czaszkowo-krzyżowa: <ul> <li>Moduł I – 40 h teorii i praktyki biodynamicznego mechanizmu terapii oraz podstawy anatomiczne i fizjologiczne.</li> <li>Moduł II – 22 h: pływy, pulsacje, linie środkowe i zaiskrzenia.</li> <li>Moduł III – 25 h zaawansowanych technik terapii czaszkowo-krzyżowej.</li> <li>Moduł IV – 40 h: trauma i terapia doświadczenia somatycznego, równoważenie układu nerwowego, system poliwagalny.</li> <li>Moduł V – 22 h: układ odpornościowy, praca z narządami wewnętrznymi, układy terapeutyczne TCK.</li> <li>Moduł VI – 22 h praca z dziećmi.</li> <li>Moduł VII – 22 h: embriologia, praca z kobietą w ciąży i połogu, praca z noworodkiem.</li> </ul> </li> <li>Sensoraki – jak wspierać rozwój integracji sensorycznej u dzieci?</li> <li>Kinezjologia edukacyjna \"Brain Gym\"® dr Paula Dennisona i Gail Dennison.</li> <li>Zoga w terapii niemowląt.</li> <li>Zoga w wadach postawy.</li> <li>Zoga Movement Therapy w pediatrii.</li> <li>Integracja Strukturalna Czaszki.</li> <li>Skolioza – diagnostyka i postępowanie fizjoterapeutyczne.</li> <li>Trening Medyczny i Terapia Kończyny Dolnej – diagnostyka wzorców ruchu i chodu w slow motion.</li> <li>Terapia mięśniowo-powięziowych punktów spustowych – podejście holistyczne.</li> <li>Terapia IASTM.</li> <li>Suche igłowanie z elementami USG.</li> <li>Uroginekologia w ujęciu osteopatycznym.</li> </ul><p>Wszystko, czym zajmuje się mgr Iga Augustyniak-Drewin, wykonuje z ogromną pasją, zaangażowaniem, empatią i chęcią pomocy zarówno najmłodszym, jak i starszym pacjentom.</p>"
+        }
+      ]
+    },
+    {
+      "slug": "marcin-drewin",
+      "name": "Marcin Drewin",
+      "role": "Mgr fizjoterapii",
+      "photo": "/assets/img/doctors_img/Marcin.jpg",
+      "tags": [
+        "Rehabilitacja ortopedyczna",
+        "Urazy narządu ruchu",
+        "Terapia manualna"
+      ],
+      "heading": "Marcin Drewin – Mgr fizjoterapii",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p> Absolwent Uniwersytetu Medycznego w Lublinie na kierunku Fizjoterapia. Od 2012 roku wraz z żoną prowadzi Centrum Medyczne Fizjomedica. </p><p> Szef zakładu rehabilitacji, osoba odpowiedzialna za funkcjonowanie całej Przychodni. Przez jego ręce przechodzi większość pacjentów, u których trzeba zaplanować i wdrożyć odpowiednie postępowanie fizjoterapeutyczne. Współpracuje ze specjalistami z zakresu rehabilitacji i ortopedii aby zapewnić naszym pacjentom najlepsze rozwiązania ich problemu zdrowotnego. </p><p>Od wielu lat zajmuje się praktyką indywidualną. Jako były sportowiec interesuje się problemami z zakresu:</p><ul> <li>problemy ortopedyczne i neurologiczne</li> <li>urazy narządu ruchu (złamania, zwichnięcia, skręcenia, urazy ścięgien, mięśni, więzadeł)</li> <li>entezopatie (łokieć tenisisty, kolano skoczka, ostroga piętowa etc.)</li> <li>rehabilitacja pooperacyjna / po unieruchomieniu stawów</li> <li>zespoły bólowe barku, kręgosłupa, dyskopatie</li> <li>niedowłady i porażenia kończyn</li> </ul><p>W swojej praktyce stosuje wiele metod fizjoterapeutycznych, między innymi:</p><ul> <li>Terapia manualna według dr. Ackermanna</li> <li>Terapia manualna tkanek miękkich</li> <li>Masaż tkanek głębokich</li> <li>Terapia powięziowa i punkty spustowe</li> <li>Terapia metodą PNF</li> <li>Neuromobilizacje</li> <li>Taping sportowy</li> <li>Anatomia palpacyjna</li> </ul><p> Dodatkowo w trakcie terapii często wykorzystuje i wspomaga się najnowszymi metodami z zakresu fizykoterapii tj. terapia falą uderzeniową, czy terapia radiowa ukierunkowana TR-Therapy. </p>"
+        }
+      ]
+    },
+    {
+      "slug": "kinga-towarek",
+      "name": "Kinga Towarek",
+      "role": "rejestratorka medyczna",
+      "photo": "/assets/img/doctors_img/Kinga.jpg",
+      "tags": [
+        "Rejestracja pacjentów"
+      ],
+      "heading": "Kinga Towarek - rejestratorka medyczna",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p> Mgr Kinga Towarek ukończyła studia magisterskie z administracji i studia licencjackie z bezpieczeństwa narodowego na Uniwersytecie Marii Curie-Skłodowskiej w Lublinie. </p><p> Jest osobą zorganizowaną, wyrozumiałą, kulturalną, empatyczną i cierpliwą.<br> Pracując na stanowisku rejestratorki medycznej jako pierwsza ma kontakt z pacjentami naszej przychodni, dlatego chętnie służy pomocą i profesjonalną wiedzą medyczną z zakresu świadczonych usług w naszej placówce. </p>"
+        }
+      ]
+    },
+    {
+      "slug": "magdalena-starzynska",
+      "name": "Magdalena Starzyńska",
+      "role": "rejestratorka medyczna",
+      "photo": "/assets/img/doctors_img/RejestratorkaMagdalena.jpeg",
+      "tags": [
+        "Rejestracja pacjentów"
+      ],
+      "heading": "Magdalena Starzyńska - rejestratorka medyczna",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Życzliwie i sprawnie wspiera pacjentów w procesie rejestracji, udzielając informacji, umawiając wizyty oraz koordynując dokumentację medyczną. Dba o komfort kontaktu z naszą placówką, terminowość i rzetelną obsługę, tak aby każda wizyta przebiegała sprawnie i miło.</p>"
+        }
+      ]
+    },
+    {
+      "slug": "natalia-kowalik",
+      "name": "Natalia Kowalik",
+      "role": "Mgr fizjoterapii",
+      "photo": "/assets/img/doctors_img/NataliaKowalik.jpeg",
+      "tags": [
+        "Wady postawy i skolioza",
+        "Fizjoterapia dzieci",
+        "Bóle kręgosłupa"
+      ],
+      "heading": "Natalia Kowalik – Mgr fizjoterapii",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p> Mgr Natalia jest absolwentką Społecznej Akademii Nauk w Warszawie na kierunku fizjoterapia. Członek Krajowej Izby Fizjoterapeutów. </p><p> Jej pasją jest zgłębianie wiedzy w zakresie fizjoterapii w wadach postawy, praca ze skoliozą i nauką prawidłowej postawy ciała. Posiada empatię do dzieci i ma ciekawe pomysły jak urozmaicić im proces rehabilitacji, by wizyta miała elementy zabawy, a jednocześnie przynosiła terapeutyczne efekty. </p><p> Pracuje również z osobami dorosłymi, którym doskwierają dolegliwości bólowe kręgosłupa i narządu ruchu. Swoją wiedzę poszerza uczestnicząc w kursach doszkalających:</p><ul> <li>Aktywność fizyczna kobiet po porodzie</li> <li>Skoliozy - diagnostyka i postępowanie fizjoterapeutyczne</li> <li>Zoga w wadach postawy</li> </ul>"
+        }
+      ]
+    },
+    {
+      "slug": "urszula-kopyt",
+      "name": "Urszula Kopyt",
+      "role": "Mgr fizjoterapii",
+      "photo": "/assets/img/doctors_img/Urszula.jpg",
+      "tags": [
+        "Kierownik fizjoterapii",
+        "Terapia obrzęków",
+        "Zabiegi na twarz i ciało"
+      ],
+      "heading": "Urszula Kopyt - Mgr fizjoterapii",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p> Absolwentka Wyższej Szkoły Społeczno-Przyrodniczej w Lublinie na kierunku fizjoterapia. </p><p> Mgr Urszula Kopyt w naszej przychodni jest na stanowisku kierownika fizjoterapii. Wykonuje konsultacje i wizyty fizjoterapeutyczne, kwalifikujące pacjentów do podjęcia zabiegów rehabilitacyjnych. </p><p> Mgr Urszula Kopyt specjalizuje się w zabiegach pielęgnacyjnych na twarz i ciało, oraz w zabiegach i masażach relaksacyjnych w naszym SPA. Prowadzi również rehabilitację w obrzękach różnego pochodzenia, dolegliwościach bólowych i napięciowych, porażeniach nerwu trójdzielnego. </p><p>Ukończone kursy kierunkowe to:</p><ul> <li>Kompleksowa terapia przeciwobrzękowa i powięziowa</li> <li>Masaż klasyczny</li> <li>Masaż gorącymi kamieniami</li> <li>Masaż bańką chińską</li> <li>Kinesiotaping KT1/KT2</li> <li>Masaż tkanek głębokich</li> <li>USG w fizjoterapii i rehabilitacji</li> <li>Scar Work</li> <li>Suche igłowanie</li> <li>Terapia IASTM</li> <li>Diagnoza i terapia manualna stóp</li> <li>Diagnostyka ortopedyczna w fizjoterapii</li> <li>Masaż twarzy Kobido</li> <li>Masaż balijski</li> <li>Kinesiotaping w medycynie estetycznej i kosmetologii</li> <li>Kinesiotaping w logopedii, medycynie estetycznej twarzy i fizjoterapii stomatologicznej</li> <li>Neuromięśniowe modelowanie twarzy w kosmetologii</li> <li>Diagnostyka i terapia stawów skroniowo-żuchwowych</li> <li>Masaż Korugi</li> </ul><p> Ponadto mgr Urszula Kopyt jest osobą niezwykle empatyczną i kompetentną, by zawsze służyć pomocą naszym pacjentom. </p>"
+        }
+      ]
+    },
+    {
+      "slug": "paulina-lis",
+      "name": "Paulina Lis",
+      "role": "Mgr fizjoterapii",
+      "photo": "/assets/img/doctors_img/PaulinaLis.jpeg",
+      "tags": [
+        "Wady postawy u dzieci",
+        "Gimnastyka mózgu",
+        "Rehabilitacja domowa"
+      ],
+      "heading": "Paulina Lis – Mgr fizjoterapii",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p> Absolwentka Wyższej Szkoły Społeczno-Przyrodniczej w Lublinie, na kierunku fizjoterapia. </p><p> Mgr Paulina Lis w naszym Centrum zajmuje się rehabilitacją dzieci z wadami postawy, stóp, skoliozą. Oraz jest jednym z kinezjologów prowadzących \"Gimnastykę Mózgu\" metodą Dennisona w naszym Centrum. </p><p> Prowadzi również usprawnianie pacjentów w warunkach domowych - gimnastyka lecznicza z pacjentami o różnej etiologii dolegliwości bólowych, masaże lecznicze i relaksacyjne oraz fizykoterapia mobilnymi aparatami. </p><p>Ukończone kursy m.in.:</p><ul> <li>Skoliozy – diagnostyka i postępowanie fizjoterapeutyczne</li> <li>Zoga Therapy w Pediatrii</li> <li>Kinezjologia Edukacyjna „Brain Gym” metody dr Paula Dennisona i Gail Dennison</li> <li>Diagnostyka ortopedyczna w fizjoterapii – testy kliniczne</li> <li>Terapia IASTM</li> <li>Zoga w wadach postawy</li> </ul><p> Mgr Paulina o sobie:<br> Dzięki wiedzy i umiejętnościom zdobytym na studiach medycznych oraz w pracy jako fizjoterapeuta i doradca art. medycznych potrafię odpowiednio zastosować bezpieczne i efektywne ćwiczenia poprawiające funkcjonowanie organizmu.<br> Potrafię również odpowiednio dobrać pacjentowi ortezę, stabilizator, gorset itd., oraz uczę poprawnego stosowania ww. sprzętu.<br> Prywatnie jestem mamą dwóch córek. A w wolnych chwilach uprawiam jogging – uwielbiam biegać wielodystansowo. </p>"
+        }
+      ]
+    },
+    {
+      "slug": "patrycja-szczodra",
+      "name": "Patrycja Szczodra",
+      "role": "Mgr fizjoterapii",
+      "photo": "/assets/img/doctors_img/Patrycja.jpg",
+      "tags": [
+        "Terapia powięziowa",
+        "Gimnastyka korekcyjna",
+        "Bóle głowy i karku"
+      ],
+      "heading": "Patrycja Szczodra – Mgr fizjoterapii",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p> Absolwentka Wyższej Szkoły Społeczno-Przyrodniczej w Lublinie na kierunku fizjoterapia. </p><p>Ukończone kursy:</p><ul> <li>Terapia PNF</li> <li>IASTM – Mechaniczna przyrządowa regulacja powięzi w terapii mięśniowo-powięziowych punktów spustowych w zaburzeniach czynnościowych narządu ruchu</li> <li>Masaż tkanek głębokich</li> <li>Terapia wisceralna</li> <li>ScarWork – Integracja blizny z siecią powięziową</li> <li>Terapia manualna – diagnostyka różnicowa i leczenie manualne w dysfunkcjach narządu ruchu</li> <li>Terapia mięśniowo-powięziowa punktów spustowych</li> <li>Kinesiology Taping</li> <li>Neuromobilizacje</li> <li>Skoliozy – diagnostyka i postępowanie fizjoterapeutyczne</li> <li>Integracja strukturalna czaszki</li> <li>Nerw błędny w praktyce fizjoterapeuty</li> <li>Zoga Therapy – wady postawy</li> </ul><p> Specjalizuję się w terapii powięziowej, gimnastyce korekcyjnej dla dzieci, ćwiczeniach na zdrowy kręgosłup dla dorosłych, bólach głowy i karku, masażach leczniczych, rozluźnianiu mięśniowo-powięziowym kręgosłupa, punktach spustowych. </p>"
+        }
+      ]
+    },
+    {
+      "slug": "dawid-piwonski",
+      "name": "Dawid Piwoński",
+      "role": "Mgr fizjoterapii",
+      "photo": "/assets/img/doctors_img/DawidPiwonski.jpeg",
+      "tags": [
+        "Rehabilitacja ortopedyczna",
+        "Ćwiczenia indywidualne",
+        "Masaż leczniczy"
+      ],
+      "heading": "Dawid Piwoński – Mgr fizjoterapii",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p> Absolwent Mazowieckiej Akademii Medycznej w Warszawie. </p><p> Mgr Dawid o sobie:<br> Moim głównym celem jest usprawnianie pacjentów ortopedycznych. Za pomocą specjalistycznych metod oraz wiedzy zdobytej na licznych kursach niosę pacjentom ukojenie w dolegliwościach bólowych. Stosuję indywidualnie dobrane ćwiczenia, masaż oraz korzystam z nowoczesnego sprzętu dostępnego w placówce. </p><p>Ukończone kursy doszkalające:</p><ul> <li>Terapia manualna w fizjoterapii oddechowej</li> <li>Fizjoterapia osób z limfatycznym obrzękiem kończyn dolnych</li> <li>Wady postawy u dzieci i młodzieży</li> <li>Badanie i strategie leczenia dolegliwości bólowych kręgosłupa szyjnego</li> <li>Staw kolanowy – badanie i strategie leczenia</li> <li>Zespół kanału nadgarstka</li> </ul>"
+        }
+      ]
+    },
+    {
+      "slug": "tomasz-kwarciany",
+      "name": "Tomasz Kwarciany",
+      "role": "Mgr fizjoterapii",
+      "photo": "/assets/img/doctors_img/TomekKwarciany.jpeg",
+      "tags": [
+        "Rehabilitacja ortopedyczna",
+        "Techniki przeciwbólowe",
+        "Fala uderzeniowa i TR-Therapy"
+      ],
+      "heading": "Tomasz Kwarciany – Mgr fizjoterapii",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p> Tomasz Kwarciany jest absolwentem Uniwersytetu Medycznego w Białymstoku, na kierunku fizjoterapia. </p><p> W zawodzie fizjoterapeuty szczególną uwagę przykłada do indywidualnego kontaktu z pacjentami, a do ich problemów podchodzi holistycznie. </p><p> Specjalizuję się w rehabilitacji ortopedycznej oraz technikach przeciwbólowych.<br> Dodatkowo w trakcie terapii często wykorzystuje i wspomaga się najnowszymi metodami z zakresu fizykoterapii tj. terapia falą uderzeniową, czy terapia radiowa ukierunkowana TR-Therapy. </p><p>Zdobytą wiedzę teoretyczną i praktyczną poszerza każdego dnia biorąc udział w różnych kursach, szkoleniach i webinariach. M.in.:</p><ul> <li>Masaż tkanek głębokich</li> <li>COVID-19 – diagnostyka i leczenie oraz programowanie fizjoterapii osób w trakcie choroby oraz po jej przebyciu</li> <li>Staw kolanowy – badanie i strategie leczenia</li> <li>Kompleks barkowy – badanie i strategie leczenia</li> <li>Leczenie pourazowe oraz przygotowanie pacjenta do zabiegu chirurgicznego stawu kolanowego</li> <li>Postępowanie w przypadku uszkodzenia pierścienia rotatorów – ścięgna mięśnia nadgrzebieniowego</li> <li>Pourazowa niestabilność stawu skokowego</li> <li>Nowoczesna rehabilitacja ortopedyczna – staw kolanowy</li> <li>Kompleksowa terapia tkanek miękkich</li> <li>Terapia mięśniowo-powięziowych punktów spustowych</li> </ul><p>W wolnym czasie mgr Tomek jest kibicem piłki nożnej oraz Formuły 1, a także grywa w siatkówkę.</p>"
+        }
+      ]
+    },
+    {
+      "slug": "paulina-stawczyk",
+      "name": "Paulina Stawczyk",
+      "role": "Mgr fizjoterapii",
+      "photo": "/assets/img/doctors_img/Paulina.jpg",
+      "tags": [
+        "Uroginekologia",
+        "Staw skroniowo-żuchwowy",
+        "Masaże modelujące"
+      ],
+      "heading": "Paulina Stawczyk - Mgr fizjoterapii",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p> Absolwentka Społecznej Akademii Nauk w Warszawie na kierunku fizjoterapia. </p><p>Specjalizuję się w uroginekologii:</p><ul> <li>rozejście mięśnia prostego brzucha</li> <li>nietrzymanie moczu</li> <li>endometrioza</li> <li>blizny w obrębie jamy brzusznej</li> <li>bolesne miesiączki</li> <li>fizjoterapia kobiet w ciąży oraz w połogu</li> </ul><p>A także w:</p><ul> <li>bólach głowy pochodzenia szyjnego</li> <li>problemach stawów skroniowo-żuchwowych</li> <li>bruksizmie</li> <li>złamaniach</li> <li>zapaleniu zatok</li> <li>dolegliwościach bólowych kręgosłupa:</li> <ul> <li>sztywności karku</li> <li>bóle napięciowe</li> <li>punkty spustowe</li> </ul> <li>masażach leczniczych</li> <li>zabiegach i masażach modelujących sylwetkę w Wegańskim SPA</li> </ul><p>Ukończone kursy kierunkowe to:</p><ul> <li>Masaż tkanek głębokich</li> <li>Rozejście mięśnia prostego brzucha – terapia kompleksowa</li> <li>USG w fizjoterapii i rehabilitacji</li> <li>Blizna – terapia kompleksowa</li> <li>Kinesiotaping KT1/KT2</li> <li>Terapia wisceralna</li> <li>Uroginekologia w ujęciu osteopatycznym</li> <li>Podstawy terapii manualnej</li> <li>Endometrioza i bolesne miesiączki w postępowaniu fizjoterapeutycznym</li> <li>Kinesiotaping w medycynie estetycznej i kosmetologii</li> <li>Terapia IASTM</li> <li>Diagnostyka ortopedyczna w fizjoterapii – testy kliniczne</li> <li>Neuromięśniowe modelowanie twarzy w kosmetologii</li> <li>Masaż Kobido z elementami tapingu twarzy</li> <li>Diagnoza i terapia manualna stóp</li> <li>Suche igłowanie z elementami ultrasonografii narządu ruchu</li> <li>Kompleksowa fizjoterapia w uroginekologii</li> </ul>"
+        }
+      ]
+    },
+    {
+      "slug": "wojciech-cichawa",
+      "name": "Wojciech Cichawa",
+      "role": "Mgr fizjoterapii",
+      "photo": "/assets/img/doctors_img/Wojciech.jpg",
+      "tags": [
+        "Terapia manualna",
+        "Rehabilitacja pourazowa",
+        "Drenaż limfatyczny"
+      ],
+      "heading": "Wojciech Cichawa - Mgr fizjoterapii",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p> Absolwent Uniwersytetu Medycznego w Łodzi na kierunku fizjoterapia. </p><p>Ukończone kursy:</p><ul> <li>Współczesne metody diagnostyki i terapii tkanek miękkich</li> <li>Techniki energizacji mięśni, aktywnego rozluźniania, dysbalans mięśniowy</li> <li>Anatomia palpacyjna w ujęciu klinicznym</li> <li>Terapia manualna kręgosłupa</li> <li>Manualna terapia punktów spustowych</li> <li>Masaż tkanek głębokich</li> </ul><p> Specjalizuję się również w terapii manualnej, rehabilitacji po urazach, rehabilitacji domowej oraz drenażu limfatycznym. </p><p> W terapii wykorzystuje również najnowsze metody z zakresu fizykoterapii tj. terapia falą uderzeniową i terapia radiowa ukierunkowana TR-Therapy. </p>"
+        }
+      ]
+    },
+    {
+      "slug": "karolina-koneczna",
+      "name": "Karolina Koneczna",
+      "role": "Mgr fizjoterapii",
+      "photo": "/assets/img/doctors_img/Karolina.jpg",
+      "tags": [
+        "Terapia powięziowa",
+        "Rehabilitacja geriatryczna",
+        "Masaże i zabiegi na ciało"
+      ],
+      "heading": "Karolina Koneczna - Mgr fizjoterapii",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p> Absolwentka Akademii Wychowania Fizycznego w Krakowie na kierunku fizjoterapia. </p><p>Ukończone kursy:</p><ul> <li>Terapia PNF</li> <li>Masaż tkanek głębokich w ujęciu klinicznym</li> <li>Kurs Kinesiotaping KT1/KT2</li> <li>Uczestniczyła również w IV Ogólnopolskim Sympozjum Rehabilitacji w Chorobach Nerek i Układu Moczowego</li> </ul><p> Interesuję się tematyką dotyczącą pracy z powięzią, taśmami anatomicznymi oraz rehabilitacją geriatryczną. Wykonuje również masaże i zabiegi na ciało w Wegańskim SPA. </p>"
+        }
+      ]
+    },
+    {
+      "slug": "joanna-zuchowska",
+      "name": "Joanna Żuchowska",
+      "role": "Mgr fizjoterapii",
+      "photo": "/assets/img/doctors_img/JoannaZuchowska.jpeg",
+      "tags": [
+        "Wady postawy u dzieci",
+        "Gimnastyka mózgu",
+        "Ćwiczenia dla kobiet w ciąży"
+      ],
+      "heading": "Joanna Żuchowska – Mgr fizjoterapii",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p> Absolwentka Wyższej Szkoły Społeczno-Przyrodniczej w Lublinie na kierunku fizjoterapia. </p><p> Joanna swoje doświadczenie zdobywała prowadząc ćwiczenia indywidualne z pacjentami neurologicznymi i ortopedycznymi, stosując najnowsze metody z zakresu fizjoterapii. Mgr Joanna rehabilituje również pacjentów w warunkach domowych. </p><p> W naszym Centrum Medycznym mgr Asia prowadzi rehabilitację dzieci z wadami postawy tj. skolioza, wada stóp, kolan, bioder. Prowadzi indywidualne ćwiczenia korekcyjne oraz Gimnastykę Mózgu metodą Dennisona. </p><p> Tematyka kobiet w ciąży i pediatrii nigdy nie była jej obca. Jest również instruktorem ćwiczeń dla kobiet w ciąży - \"Aktywne 9 miesięcy\" oraz Specjalistą Kinezjologii edukacyjnej Gimnastyka mózgu - Metoda Dennisona. </p><p> Ukończone kursy m.in.: </p><ul> <li>Skoliozy - diagnostyka i postępowanie fizjoterapeutyczne</li> <li>Kinezjologia Edukacyjna \"Brain Gym\" Metody dr Paula Dennisona i Gail Dennison</li> </ul><p>Mgr Joanna o sobie: Pogłębiam swoje zainteresowania w tematyce pracy z dziećmi oraz fizjoterapii w neurologii. Wszystko czym się zajmuję wykonuję z pasją, zaangażowaniem i chęcią pomocy innym.</p>"
+        }
+      ]
+    },
+    {
+      "slug": "monika-grzybowska",
+      "name": "Monika Grzybowska",
+      "role": "Mgr fizjoterapii",
+      "photo": "/assets/img/doctors_img/Monika.jpg",
+      "tags": [
+        "Metoda PNF",
+        "Rehabilitacja domowa",
+        "Dobór sprzętu ortopedycznego"
+      ],
+      "heading": "Monika Grzybowska – Mgr fizjoterapii",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p> Absolwentka Mazowieckiej Uczelni Medycznej w Warszawie na kierunku fizjoterapia. </p><p> Mgr Monika Grzybowska zajmuje się usprawnianiem pacjentów oraz prowadzeniem ćwiczeń indywidualnych z pacjentami neurologicznymi i ortopedycznymi w warunkach domowych. </p><p> Znajduje mocne strony pacjenta, które wykorzystuje do pracy nad tymi słabszymi przy zastosowaniu metody PNF, dzięki uzyskanym kursom PNF 1 i 2. Podczas procesu rehabilitacji wykorzystuje również terapię punktami spustowymi, masaż tkanek głębokich oraz kinesiology taping. </p><p> Dzięki wykształceniu medycznemu fizjoterapeuty oraz uprawnieniom trenera personalnego potrafi wnikliwie analizować biomechanikę ludzkiego ciała i dobierać bezpieczne i efektywne ćwiczenia poprawiające funkcjonowanie organizmu. Integralną częścią prowadzonej rehabilitacji jest zaopatrzenie ortopedyczne. </p><p> Wiedzę zdobytą jako przedstawiciel medyczny w zakresie doboru sprzętu rehabilitacyjno-ortopedycznego wykorzystuje w procesie rehabilitacji, udzielając porad dotyczących odpowiedniego wyboru sprzętu rehabilitacyjnego, jak również ucząc pacjentów poprawnego stosowania go. </p>"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "categories": [
+    {
+      "id": "fizykoterapia",
+      "title": "Fizykoterapia",
+      "items": [
+        {
+          "name": "Elektroterapia",
+          "details": [],
+          "price": "10,00 zł"
+        },
+        {
+          "name": "Pole magnetyczne",
+          "details": [],
+          "price": "10,00 zł"
+        },
+        {
+          "name": "Ultradźwięki/fonoforeza",
+          "details": [],
+          "price": "10,00 zł"
+        },
+        {
+          "name": "Laser",
+          "details": [],
+          "price": "10,00 zł"
+        },
+        {
+          "name": "Krioterapia (ciekły azot)",
+          "details": [],
+          "price": "15,00 zł"
+        },
+        {
+          "name": "Jonoforeza",
+          "details": [],
+          "price": "10,00 zł"
+        },
+        {
+          "name": "Terapuls/Diatermia",
+          "details": [],
+          "price": "10,00 zł"
+        },
+        {
+          "name": "Elektrostymulacja nerwu twarzowego",
+          "details": [],
+          "price": "20,00 zł"
+        },
+        {
+          "name": "Galwanizacja twarzy elektrodą Bergoniego",
+          "details": [],
+          "price": "20,00 zł"
+        },
+        {
+          "name": "Fala uderzeniowa",
+          "details": [],
+          "price": "1 x 50,00 zł"
+        },
+        {
+          "name": "Tecar Tr-Therapy",
+          "details": [
+            "Terapia radiofalowa ukierunkowana"
+          ],
+          "price": "100,00 zł"
+        }
+      ]
+    },
+    {
+      "id": "hydroterapia",
+      "title": "Hydroterapia",
+      "items": [
+        {
+          "name": "Kąpiel wirowa - ręce",
+          "details": [],
+          "price": "20,00 zł"
+        },
+        {
+          "name": "Kąpiel wirowa - nogi",
+          "details": [],
+          "price": "30,00 zł"
+        }
+      ]
+    },
+    {
+      "id": "swiatlolecznictwo",
+      "title": "Światłolecznictwo",
+      "items": [
+        {
+          "name": "Światłolecznictwo (SOLLUX lub BIOPTRON)",
+          "details": [],
+          "price": "10,00 zł"
+        }
+      ]
+    },
+    {
+      "id": "kinezyterapia",
+      "title": "Kinezyterapia",
+      "items": [
+        {
+          "name": "Ćwiczenia indywidualne z fizjoterapeutą",
+          "details": [],
+          "price": "150,00 zł"
+        },
+        {
+          "name": "Leczenie skolioz, ćwiczenia terapią PNF, trójwymiarowa terapia stóp, nauka prawidłowej postawy ciała itp.",
+          "details": [],
+          "price": "150,00 zł"
+        },
+        {
+          "name": "Gimnastyka Mózgu - metoda Dennisona",
+          "details": [],
+          "price": "150,00 zł"
+        },
+        {
+          "name": "Ćwiczenia w odciążeniu lub z oporem",
+          "details": [],
+          "price": "10,00 zł"
+        },
+        {
+          "name": "Ćwiczenia manualne rąk z wykorzystaniem przyrządów",
+          "details": [],
+          "price": "12,00 zł"
+        },
+        {
+          "name": "Kołeczki do ćwiczeń rąk oraz obręczy barkowej",
+          "details": [],
+          "price": "12,00 zł"
+        },
+        {
+          "name": "Rotory do ćwiczeń kończyn górnych i dolnych",
+          "details": [],
+          "price": "12,00 zł"
+        },
+        {
+          "name": "Rower stacjonarny",
+          "details": [],
+          "price": "12,00 zł"
+        },
+        {
+          "name": "Bieżnia",
+          "details": [],
+          "price": "12,00 zł"
+        }
+      ]
+    },
+    {
+      "id": "masaz-leczniczy",
+      "title": "Masaż leczniczy",
+      "items": [
+        {
+          "name": "Masaż częściowy 15 min.",
+          "details": [],
+          "price": "50,00 zł"
+        },
+        {
+          "name": "Masaż całych pleców 30 min.",
+          "details": [],
+          "price": "80,00 zł"
+        },
+        {
+          "name": "Masaż całego ciała 60 min.",
+          "details": [],
+          "price": "150,00 zł"
+        },
+        {
+          "name": "Drenaż limfatyczny 30 min.",
+          "details": [],
+          "price": "80,00 zł"
+        },
+        {
+          "name": "Masaż terapeutyczny twarzy (np. w przypadku porażenia nerwu trójdzielnego) 30 min.",
+          "details": [],
+          "price": "80,00 zł"
+        }
+      ]
+    },
+    {
+      "id": "terapia-indywidualna",
+      "title": "Terapia indywidualna",
+      "items": [
+        {
+          "name": "Terapia manualna 45min.",
+          "details": [
+            "Metoda Ackermanna",
+            "MTG (Terapia Tkanek Głębokich)",
+            "Terapia Punktów Spustowych",
+            "FDM (Fascial Distortion Model)",
+            "IASTM (narzędziowa terapia powięziowa)"
+          ],
+          "price": "150,00 zł"
+        },
+        {
+          "name": "Leczenie stawu skroniowo-żuchwowego, bruksizm 45min.",
+          "details": [],
+          "price": "150,00 zł"
+        },
+        {
+          "name": "Terapia wisceralna",
+          "details": [],
+          "price": "150,00 zł"
+        },
+        {
+          "name": "Kinesiology Taping",
+          "details": [],
+          "price": "50,00 zł"
+        },
+        {
+          "name": "Terapia czaszkowo-krzyżowa - osteopatyczna metoda regeneracji organizmu",
+          "details": [],
+          "price": "200,00 zł"
+        },
+        {
+          "name": "Rehabilitacja z dojazdem do domu",
+          "details": [],
+          "price": "200,00 zł"
+        }
+      ]
+    },
+    {
+      "id": "scarwork",
+      "title": "ScarWork – praca z blizną",
+      "items": [
+        {
+          "name": "1 wizyta",
+          "details": [
+            "Konsultacja, badanie, dobór programu zabiegowego"
+          ],
+          "price": "150,00 zł"
+        },
+        {
+          "name": "2 wizyta",
+          "details": [
+            "terapia indywidualna"
+          ],
+          "price": ""
+        },
+        {
+          "name": "Mała blizna 30 min.",
+          "details": [],
+          "price": "120,00 zł"
+        },
+        {
+          "name": "Średnia blizna 45 min.",
+          "details": [
+            "(np. po cesarskim cięciu)"
+          ],
+          "price": "150,00 zł"
+        },
+        {
+          "name": "Duża blizna 60 min.",
+          "details": [],
+          "price": "180,00 zł"
+        }
+      ]
+    },
+    {
+      "id": "uroginekologia",
+      "title": "Rehabilitacja dla kobiet – uroginekologia",
+      "items": [
+        {
+          "name": "Masaż pleców dla kobiet w ciąży 30 min.",
+          "details": [],
+          "price": "80,00 zł"
+        },
+        {
+          "name": "Terapia w rozejściu mięśnia prostego brzucha",
+          "details": [],
+          "price": "150,00 zł"
+        },
+        {
+          "name": "Terapia dla kobiet w przypadku nietrzymania moczu",
+          "details": [],
+          "price": "150,00 zł"
+        },
+        {
+          "name": "Terapia uroginekologiczna (m.in. bolesne miesiączkowanie, endometrioza, rehabilitacja po i przed operacją uroginekologiczną)",
+          "details": [],
+          "price": "150,00 zł"
+        },
+        {
+          "name": "Terapie manualne przed i po operacjach plastycznych/liposukcji",
+          "details": [],
+          "price": "150,00 zł"
+        }
+      ]
+    },
+    {
+      "id": "pediatria",
+      "title": "Fizjoterapia w pediatrii",
+      "items": [
+        {
+          "name": "Badanie fizjoterapeutyczne i ocena neurorozwojowa niemowląt",
+          "details": [],
+          "price": "200,00 zł"
+        },
+        {
+          "name": "Badanie i diagnoza skolioz/wad postawy obejmująca całe ciało",
+          "details": [],
+          "price": "200,00 zł"
+        },
+        {
+          "name": "Rehabilitacja w zaburzeniach rozwojowych niemowląt i małych dzieci 0-3 r.ż. - kolejna wizyta",
+          "details": [],
+          "price": "150,00 zł"
+        },
+        {
+          "name": "Terapia skolioz i wad postawy u dzieci 3-18 r.ż.",
+          "details": [],
+          "price": "150,00 zł"
+        },
+        {
+          "name": "Terapia Neurotaktylna dr S. Masgutowej.",
+          "details": [],
+          "price": "150,00 zł"
+        },
+        {
+          "name": "Nauka rodziców masażu niemowląt",
+          "details": [
+            "masaż Shantala",
+            "masaż Taktylny"
+          ],
+          "price": "150,00 zł"
+        },
+        {
+          "name": "Terapia czaszkowo-krzyżowa dla dzieci",
+          "details": [
+            "osteopatyczna metoda równoważenia płynów tkankowych i płynu mózgowo-rdzeniowego,",
+            "pozbywanie się traum i trudnych zachowań,",
+            "mocno wycisza, relaksuje i wprowadza w stan regeneracji organizmu."
+          ],
+          "price": "150,00 zł"
+        }
+      ]
+    },
+    {
+      "id": "poradnia",
+      "title": "Poradnia – konsultacje",
+      "items": [
+        {
+          "name": "Konsultacja fizjoterapeutyczna osób dorosłych - badanie i dobór zabiegów",
+          "details": [],
+          "price": "bezpłatnie"
+        },
+        {
+          "name": "Konsultacja fizjoterapeutyczna dzieci w kierunku wad postawy lub badanie niemowląt",
+          "details": [],
+          "price": "200,00 zł"
+        }
+      ]
+    }
+  ],
+  "feesTitle": "Opłaty za udostępnienie dokumentacji medycznej",
+  "fees": [
+    "jedna strona wyciągu lub odpisu dokumentacji medycznej - 6,00 zł",
+    "jedna strona kopii dokumentacji medycznej - 0,50 zł",
+    "sporządzenie wyciągu, odpisu lub kopii dokumentacji medycznej na elektronicznym nośniku danych - 3,00 zł"
+  ]
+}

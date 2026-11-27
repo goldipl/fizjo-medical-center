@@ -1,0 +1,124 @@
+{
+  "title": "Zabiegi upiększające - Twarz",
+  "images": [
+    {
+      "src": "/assets/img/spa/trbeauty-twarz.jpg",
+      "alt": "TR-Beauty Twarz"
+    },
+    {
+      "src": "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_34.jpg",
+      "alt": "Centrum Medyczne Radom Spa Masaż Rehabilitacja"
+    },
+    {
+      "src": "/assets/img/gallery/centrum_medyczne_fizjomedica_radom_35.jpg",
+      "alt": "Centrum Medyczne Radom Spa Masaż Rehabilitacja"
+    }
+  ],
+  "treatments": [
+    {
+      "title": "Zabieg dotleniający Oxybrazja wodno-tlenowa OXY-O2",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p> Zabieg przeznaczony do skóry suchej, szarej, potrzebującej blasku i witalności. </p><p> Aktywny zabieg dotleniający zwęża pory, wyrównuje koloryt, dotlenia, działa energetyzująco na cerę. </p><p> Przebieg zabiegu: demakijaż, oxybrazja, maska w płachcie, wprowadzenie serum Hydria przy pomocy fal ultradźwiękowych, masaż, krem. </p><p> Zabieg oxybrazji polega na złuszczeniu martwej warstwy naskórka za pomocą jednoczesnej aplikacji tlenu i strumienia soli fizjologicznej. Tlen pobudza odbudowę włókien kolagenowych i naczyń włosowatych oraz działa dezynfekująco hamując rozwój trądziku. Bardzo skutecznie łagodzi różnego rodzaju stany zapalne oraz nawilża i zmiękcza skórę. </p>"
+        }
+      ],
+      "prices": [
+        {
+          "group": null,
+          "label": "1h 15min (twarz)",
+          "price": "160zł"
+        },
+        {
+          "group": null,
+          "label": "1h 45min (szyja i dekolt)",
+          "price": "250zł"
+        }
+      ],
+      "video": null
+    },
+    {
+      "title": "Zabieg przeciwzmarszczkowy AgeWell - z zabiegiem pod oczy",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p> Zabieg przeznaczony do skóry suchej, ze zmarszczkami, z opadającym owalem twarzy i oznakami starzenia. Polecany również jako zabieg bankietowy. </p>"
+        }
+      ],
+      "prices": [
+        {
+          "group": null,
+          "label": "1h",
+          "price": "150zł"
+        }
+      ],
+      "video": null
+    },
+    {
+      "title": "Termolifting TR-Beauty",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p> TR-BEAUTY to przełomowa i innowacyjna technologia radiofrekwencji, która pozwala na uzyskanie spektakularnych efektów w nieinwazyjnym liftingu skóry twarzy, szyi i dekoltu, usuwaniu zmarszczek, poprawie mikrocyrkulacji i eliminacji obrzęków oraz zwiększeniu elastyczności skóry. Korekta blizn, również tych potrądzikowych, to także zadanie dla TR-BEAUTY. </p><p> Jest to metoda nieinwazyjna i w 100% naturalna dla organizmu ludzkiego, wpływa na przyspieszenie \"naturalnej regeneracji\" tkanek biologicznych stymulując tkanki do ich odbudowy na poziomie komórkowym. </p><p> Zasada działania Tecar Terapii opiera się na przepływie prądu radiofrekwencyjnego o częstotliwości 480-520 kHz, który aktywizuje wewnątrz i pozakomórkowe jony, usprawnia przenikalność błony komórkowej i zdecydowanie poprawia metabolizm komórkowy. Przy odpowiednich parametrach (mocy i częstotliwości) działania urządzenia naturalna odporność tkanek biologicznych zamienia energię w ciepło (diatermia), które uruchamia przepływy krążeniowe (naczyniowe i limfatyczne) w celu termoregulacji wybranego obszaru ciała. Zwiększenie zlokalizowanego ciepła ulepsza unaczynienie obszarów poddanych zabiegowi. </p><p> Odczucia towarzyszące zabiegowi można porównać do masażu gorącymi kamieniami. Zabieg odbywa się w relaksującej pozycji leżącej. Energia przepływa poprzez jedną z dwóch elektrod - pojemnościową lub rezystywną w kierunku elektrody biernej, która zamyka obwód. W trakcie zabiegu terapeuta przesuwa elektrodę przekazując energię wewnątrz ciała pacjenta, aktywnie bazując na jego subiektywnych odczuciach ciepła. </p><p> Zabieg wykonujemy na wybranym obszarze: twarz, szyja i dekolt, okolica oczu. </p><p> <strong>EFEKTY:</strong> natychmiastowe uelastycznienie, poprawienie napięcia i sprężystości skóry, poprawa owalu twarzy, usunięcie płytkich zmarszczek, usunięcie \"chomiczków\", korekta luźnej skóry, korekta głębokich zmarszczek, korekta blizn również tych potrądzikowych. </p><p> <strong>Przeciwwskazania:</strong> ciąża, nowotwór, metalowe przedmioty lub implanty w miejscu zastosowania (rozrusznik serca, endoproteza, piercing, śruby, wkręty) </p><p> Zabieg powinien być wykonywany w seriach, najlepiej 1 - 2 razy w tygodniu. Profilaktycznie 1 raz w miesiącu. Najlepsze efekty daje terapia łączona z innymi zabiegami. </p>"
+        }
+      ],
+      "prices": [
+        {
+          "group": null,
+          "label": "1h",
+          "price": "200zł"
+        },
+        {
+          "group": null,
+          "label": "5 zabiegów",
+          "price": "900zł"
+        }
+      ],
+      "video": null
+    },
+    {
+      "title": "Masaż KOBIDO – bezinwazyjny japoński lifting z opcją kinesiotapingu liftingującego",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p> Masaż KOBIDO to japoński masaż twarzy, potocznie nazywany „liftingiem bez skalpela”, działającym na głębokie struktury skóry. Stanowi idealną, naturalną alternatywę dla inwazyjnych zabiegów odmładzających. Masaż KOBIDO jest jedną z najbardziej zaawansowanych technik masażu, obejmuje wiele złożonych ruchów, dzięki czemu działa nie tylko na powierzchni skóry, lecz również w jej głębszych warstwach, strukturach mięśni i powięzi. Ruchy powolne wpływają relaksująco i odprężająco, natomiast szybkie, mocniejsze i głębokie pobudzają skórę oraz stymulują produkcję kolagenu i elastyny, co poprawia jej jędrność i elastyczność. </p><p>Systematycznie wykonywany masaż KOBIDO prowadzi do uzyskania naturalnego efektu odmłodzenia, a także:</p><ul><li>zniwelowania nadmiernego napięcia mięśniowego w obrębie twarzy oraz karku;</li><li>spłycenia zmarszczek mimicznych;</li><li>zmniejszenia oznak starzenia się skóry;</li><li>poprawy konturu twarzy, zmniejszenia obrzęków i opuchlizny;</li><li>pobudzenia metabolizmu komórkowego;</li><li>eliminacji stresu;</li><li>poprawy jędrności skóry twarzy, szyi i dekoltu;</li><li>dotlenienia i zdrowszego wyglądu i kolorytu skóry.</li></ul><p> Pierwsze efekty masażu KOBIDO widoczne są już po pierwszej sesji, jednak w celu utrzymania i uzyskania trwałego rezultatu warto wykonywać masaż regularnie. Optymalna ilość masaży w serii to 10-12, wykonywanych 1-2 razy w tygodniu. Po tym czasie masaż należy wykonywać najlepiej raz na kilka tygodni, aby utrwalić jego działanie. Pełna sesja jednego masażu KOBIDO trwa 1 godzinę. </p><p>Masaż Kobido składa się z poszczególnych etapów:</p><ul><li>rozluźniający – wykonywany bez użycia kosmetyków, niwelujący napięcia mięśniowe, wygładzający delikatne zmarszczki mimiczne,</li><li>relaksujący – obejmujący okolice twarzy, karku, dekoltu i górnej części pleców,</li><li>drenaż limfatyczny – usprawniający transport limfy, zmniejszający obrzęki i opuchliznę,</li><li>liftingujący – najbardziej intensywny\n                                    i najmocniejszy etap masażu,</li><li>uspokajający – wyciszający,</li><li>akupresura – praca na poszczególnych punktach energetycznych, usprawnienie przepływu energii życiowej.</li></ul><p> W celu wzmocnienia i utrwalenia efektów masażu, po jego zakończeniu można zastosować kinesiotaping – oklejanie za pomocą taśm. </p><p> Do elementów masażu Kobido dołączamy również technikę rozluźniania czepca ścięgnistego. Jest to wspólne ścięgno dla mięśnia potyliczno-czołowego i mięśnia skroniowo-ciemieniowego, zrośnięte ściśle ze skórą głowy, a upośledzenie jego przesuwalności może powodować częste zawroty oraz bóle migrenowe i napięciowe głowy. Technika ta polega na chwycie palcami włosów pacjenta tuż przy skórze i przytrzymaniu do momentu rozluźnienia wszystkich struktur, z którymi łączy się czepiec. </p><p>Masażu KOBIDO nie wykonujemy, gdy występują następujące przeciwwskazania:</p><ul><li>stany zapalne organizmu - podwyższona temperatura ciała;</li><li>stany zapalne skóry;</li><li>przerwanie ciągłości naskórka;</li><li>cera mocno naczyniowa;</li><li>stany ropne okołozębowe, ekstrakcja zęba;</li><li>trądzik różowaty w fazie zaostrzeń.</li></ul><p> W przypadku osób korzystających z innych, inwazyjnych zabiegów kosmetycznych, należy pamiętać o zachowaniu odstępu czasowego przed wykonaniem masażu Kobido. </p>"
+        }
+      ],
+      "prices": [
+        {
+          "group": null,
+          "label": "1h",
+          "price": "200zł taping + 40zł"
+        },
+        {
+          "group": null,
+          "label": "5 zabiegów",
+          "price": "900zł taping + 50zł"
+        }
+      ],
+      "video": null
+    },
+    {
+      "title": "Masaż Korugi",
+      "blocks": [
+        {
+          "type": "html",
+          "html": "<p>Masaż Korugi - jest innowacyjną, nieinwazyjną techniką liftingującą, polegającą na głębokiej stymulacji mięśni, redukcji drobnych zmarszczek, poprawiającą elastyczność oraz jędrność skóry. Zmniejsza efekty starzenia się skóry, przywraca promienny wygląd, wpływa na odżywienie tkanek. Zabieg obejmuje twarz, szyję, kark, dekolt oraz skórę głowy. Jego nadrzędnym celem jest modelowanie konturu twarzy, poprawienie jej owalu i przywrócenie symetrii. Masaż Korugi wpływa dobroczynnie nie tylko na skórę, ale także na głębsze warstwy mięśniowe. Jednym z elementów masażu jest również drenaż limfatyczny, wspomagający usuwanie toksyn oraz redukcję obrzęków w obrębie twarzy i górnych partii ciała.</p><p>Pomimo intensywności działania, rytuał Masażu Korugi przynosi głębokie odprężenie całego ciała, zmniejsza napięcia mięśniowe, wpływa na wyciszenie, poprawę jakości snu oraz dobre samopoczucie. Podczas masażu pacjent odczuwa głęboki relaks, który pozostaje z nim na długo.</p>"
+        }
+      ],
+      "prices": [
+        {
+          "group": null,
+          "label": "1h",
+          "price": "200zł taping + 40zł"
+        },
+        {
+          "group": null,
+          "label": "5 zabiegów",
+          "price": "900zł taping + 50zł"
+        }
+      ],
+      "video": null
+    }
+  ]
+}
