@@ -18,10 +18,10 @@ useSeoMeta({ robots: "noindex, follow" });
       <Container class="text-center">
         <p class="text-gradient-brand font-display text-7xl font-extrabold sm:text-8xl">{{ error.status ?? error.statusCode ?? 500 }}</p>
         <h1 class="mt-4 text-3xl font-extrabold text-navy sm:text-4xl">{{ title }}</h1>
-        <p v-if="notFound" class="mx-auto mt-4 max-w-xl text-lg text-muted">
+        <p v-if="notFound" class="mx-auto mt-4 max-w-xl text-lead text-muted">
           Strona mogła zostać przeniesiona lub usunięta. Sprawdź adres albo przejdź do jednej z poniższych stron.
         </p>
-        <p v-else class="mx-auto mt-4 max-w-xl text-lg text-muted">
+        <p v-else class="mx-auto mt-4 max-w-xl text-lead text-muted">
           Spróbuj odświeżyć stronę za chwilę albo przejdź do jednej z poniższych stron.
         </p>
         <div class="mt-8 flex flex-wrap justify-center gap-3">

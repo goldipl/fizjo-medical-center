@@ -31,6 +31,12 @@
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
 
+  /* Wlasne rozmiary tekstu (klasy text-lead, text-card); na telefonach zmniejszane nizej */
+  --text-lead: 1.125rem; /* wstepy pod naglowkami */
+  --text-lead--line-height: calc(1.75 / 1.125);
+  --text-card: 0.95rem; /* opisy w kartach */
+  --text-card--line-height: 1.5;
+
   --radius-card: 1.25rem;
   --radius-panel: 2rem;
 
@@ -89,8 +95,34 @@ body {
   background: #ffffff;
   color: var(--color-ink);
   font-family: var(--font-sans);
+  font-size: var(--text-base);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+/* Mniejsza typografia na telefonach (ponizej breakpointu sm = 40rem). Nadpisujemy zmienne skali
+   Tailwinda, wiec klasy text-sm, text-lg, text-2xl itd. zmniejszaja sie same, a od sm: w gore
+   obowiazuja rozmiary domyslne. W nawiasach rozmiar na wiekszych ekranach. */
+@media (width < 40rem) {
+  :root {
+    --text-sm: 0.8125rem; /* 13px (14px) */
+    --text-base: 0.9375rem; /* 15px (16px) */
+    --text-lg: 1.0625rem; /* 17px (18px) */
+    --text-xl: 1.125rem; /* 18px (20px) */
+    --text-2xl: 1.3125rem; /* 21px (24px) */
+    --text-3xl: 1.625rem; /* 26px (30px) */
+    --text-4xl: 1.875rem; /* 30px (36px) */
+    --text-7xl: 3.75rem; /* 60px (72px) */
+    --text-lead: 0.9375rem; /* 15px (18px) */
+    --text-card: 0.875rem; /* 14px (15.2px) */
+  }
+
+  /* iOS powieksza strone przy fokusie pola, w ktorym tekst ma mniej niz 16px */
+  input,
+  textarea,
+  select {
+    font-size: 1rem;
+  }
 }
 
 h1,
@@ -135,7 +167,7 @@ p {
 }
 .rich h3 {
   margin-top: 2rem;
-  font-size: 1.125rem;
+  font-size: var(--text-lg);
   font-weight: 700;
   color: var(--color-navy);
 }
@@ -147,7 +179,7 @@ p {
 }
 .rich h3 + h3 {
   margin-top: 0.75rem;
-  font-size: 1rem;
+  font-size: var(--text-base);
   color: var(--color-brand);
 }
 .rich strong {
@@ -207,7 +239,7 @@ p {
 }
 .rich em {
   color: var(--color-muted);
-  font-size: 0.875rem;
+  font-size: var(--text-sm);
 }
 .rich img {
   display: inline-block;

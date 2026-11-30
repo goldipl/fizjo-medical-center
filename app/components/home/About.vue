@@ -37,7 +37,7 @@ const stats = [
 
       <div>
         <SectionHeading id="o-nas-heading" eyebrow="O nas" title="Nowoczesne centrum rehabilitacji z indywidualnym podejściem" />
-        <div class="mt-6 space-y-4 text-lg leading-relaxed text-muted">
+        <div class="mt-6 space-y-4 text-lead leading-relaxed text-muted">
           <p>
             Centrum Medyczne FizjoMedica to nowoczesny kompleks medyczny świadczący szeroki zakres usług medycznych w ramach umów z NFZ i
             Grupą LUX&nbsp;MED oraz komercyjnie, dostosowanych indywidualnie do każdego pacjenta.

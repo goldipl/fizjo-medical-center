@@ -27,7 +27,7 @@ withDefaults(defineProps<{ badge?: string; title?: string; text?: string }>(), {
           {{ badge }}
         </p>
         <h2 class="mt-4 text-3xl font-extrabold leading-tight sm:text-4xl">{{ title }}</h2>
-        <p class="mt-3 max-w-2xl text-lg text-white/80">{{ text }}</p>
+        <p class="mt-3 max-w-2xl text-lead text-white/80">{{ text }}</p>
       </div>
       <div class="flex flex-col gap-3 sm:flex-row lg:flex-col">
         <ButtonLink :href="site.phones.mobile.href" variant="primary" size="lg">

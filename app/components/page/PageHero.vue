@@ -19,7 +19,7 @@ useJsonLd("breadcrumbs", breadcrumbJsonLd(items.value));
         <div class="max-w-3xl">
           <Eyebrow v-if="eyebrow" light>{{ eyebrow }}</Eyebrow>
           <h1 class="mt-3 text-4xl font-extrabold leading-[1.08] text-white sm:text-5xl">{{ title }}</h1>
-          <p v-if="lead" class="mt-5 text-lg leading-relaxed text-white/75">{{ lead }}</p>
+          <p v-if="lead" class="mt-5 text-lead leading-relaxed text-white/75">{{ lead }}</p>
           <slot />
         </div>
         <slot name="aside" />

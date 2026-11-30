@@ -35,7 +35,7 @@ usePageSeo("zdjecia", "/zdjecia/");
       <section aria-labelledby="film-tytul" class="grid gap-10 rounded-4xl bg-paper p-6 sm:p-10 lg:grid-cols-[1fr_1.3fr] lg:items-center">
         <div>
           <SectionHeading id="film-tytul" eyebrow="Film" title="Zobacz nasze Centrum na filmie" />
-          <p class="mt-4 text-lg text-muted">Więcej zdjęć i aktualności publikujemy w mediach społecznościowych.</p>
+          <p class="mt-4 text-lead text-muted">Więcej zdjęć i aktualności publikujemy w mediach społecznościowych.</p>
           <SocialButtons class="mt-6" />
         </div>
         <VideoEmbed provider="youtube" :video-id="galleryFilm" title="Centrum Medyczne FizjoMedica – film" />

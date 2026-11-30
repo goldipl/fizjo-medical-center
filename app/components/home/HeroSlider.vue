@@ -139,7 +139,7 @@ const controlClass =
               :is="i === 0 ? 'h1' : 'h2'"
               :class="[
                 reveal(i === index, 1).class,
-                'mt-4 text-[2.3rem] font-extrabold leading-[1.06] text-white sm:text-5xl lg:text-[2.25rem] xl:text-[2.85rem]',
+                'mt-4 text-4xl font-extrabold leading-[1.06] text-white sm:text-5xl lg:text-[2.25rem] xl:text-[2.85rem]',
               ]"
               :style="reveal(i === index, 1).style"
             >
@@ -147,7 +147,7 @@ const controlClass =
                 {{ " " }}<span class="text-sky">{{ slide.accent }}</span>
               </template>
             </component>
-            <p :class="[reveal(i === index, 2).class, 'mt-5 max-w-xl text-lg leading-relaxed text-white/75']" :style="reveal(i === index, 2).style">
+            <p :class="[reveal(i === index, 2).class, 'mt-5 max-w-xl text-lead leading-relaxed text-white/75']" :style="reveal(i === index, 2).style">
               {{ slide.text }}
             </p>
             <div :class="[reveal(i === index, 3).class, 'mt-8 flex flex-wrap gap-3']" :style="reveal(i === index, 3).style">

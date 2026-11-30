@@ -63,7 +63,7 @@ const therapies = [
               <h3 class="font-display text-2xl font-extrabold text-navy">{{ t.title }}</h3>
               <p class="mt-3 leading-relaxed text-muted">{{ t.text }}</p>
               <ul class="mt-5 space-y-2.5">
-                <li v-for="p in t.points" :key="p" class="flex gap-2.5 text-[0.95rem] text-ink">
+                <li v-for="p in t.points" :key="p" class="flex gap-2.5 text-card text-ink">
                   <Check class="mt-0.5 size-5 shrink-0 text-leaf" aria-hidden="true" />
                   {{ p }}
                 </li>

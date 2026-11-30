@@ -30,7 +30,7 @@ const centered = computed(() => props.align === "center");
     </component>
     <p
       v-if="lead"
-      class="mt-4 text-lg leading-relaxed"
+      class="mt-4 text-lead leading-relaxed"
       :class="[light ? 'text-white/80' : 'text-muted', { 'mx-auto max-w-2xl': centered }]"
     >
       {{ lead }}

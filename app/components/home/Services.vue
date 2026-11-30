@@ -121,7 +121,7 @@ const more = [
             </IconBadge>
             <div class="flex min-w-0 flex-1 flex-col">
               <h3 class="font-display text-lg font-bold leading-snug text-navy transition-colors group-hover:text-brand sm:mt-5">{{ s.title }}</h3>
-              <p class="mt-1.5 flex-1 text-[0.95rem] leading-relaxed text-muted sm:mt-2">{{ s.text }}</p>
+              <p class="mt-1.5 flex-1 text-card leading-relaxed text-muted sm:mt-2">{{ s.text }}</p>
               <span class="mt-5 hidden items-center justify-between border-t border-line pt-4 text-sm font-semibold text-brand sm:flex">
                 Dowiedz się więcej
                 <ArrowRight class="size-4 transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true" />

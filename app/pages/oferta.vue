@@ -125,7 +125,7 @@ useJsonLd("page", [
               <!-- summary moze zawierac tylko naglowki i tresc frazowa - stad siatka zamiast opakowania -->
               <summary class="grid cursor-pointer grid-cols-[minmax(0,1fr)_auto] gap-x-4 p-5 sm:p-6">
                 <h3 class="col-start-1 font-display text-lg font-bold text-navy sm:text-xl">{{ section.title }}</h3>
-                <span class="col-start-1 mt-1.5 block text-[0.95rem] leading-relaxed text-muted">{{ section.summary }}</span>
+                <span class="col-start-1 mt-1.5 block text-card leading-relaxed text-muted">{{ section.summary }}</span>
                 <span
                   class="col-start-2 row-span-2 row-start-1 mt-0.5 grid size-9 shrink-0 place-items-center rounded-full bg-tint text-brand transition group-hover:bg-brand group-hover:text-white"
                 >
